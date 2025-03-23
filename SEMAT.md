@@ -3,7 +3,12 @@ Detalles en puntos criticos
 | Alpha  | Detalle |
 | ------------- | ------------- |
 | ![image](https://github.com/user-attachments/assets/b2c3fffc-55ec-4bb0-9308-b6699b5f2228)| Dtalle 1 djaskldjaskldjkasd |
-
+| ![image](https://github.com/user-attachments/assets/24f5f40d-bc72-4f95-b95b-b3852f92855f)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/0a1544ec-8122-415b-8989-e0bf77e44f78)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/d464e955-5a3e-49fc-891f-2d9c9e2da8de)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/afe3c0c2-af98-4a29-980b-06b502827ff8)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/75dfdd32-fcd6-4cc9-a53d-6881464776e4)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/79ab3c46-06c3-49e3-b8e7-671ec923416c)| Dtalle 1 djaskldjaskldjkasd |
 
 | Alpha  | Estado | Detalle |
 | ------------- | ------------- | ------------- |
