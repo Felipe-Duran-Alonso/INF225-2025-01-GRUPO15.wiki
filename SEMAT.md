@@ -1,24 +1,24 @@
 ## Alphas 
 
-## Stakeholder
+### Stakeholder
 ![StakeOF](https://github.com/user-attachments/assets/a714dad7-c83b-4eb7-924f-d486dbbd5b60)
 
-## Oportunity
+### Oportunity
 ![Oport](https://github.com/user-attachments/assets/4da8083e-2a05-4f79-9743-3e6da5ea9c07)
 
-## Software System
+### Software System
 ![Soft](https://github.com/user-attachments/assets/226b2a7d-c923-4209-ba0d-c8fe8514d61e)
 
-## Work
+### Work
 ![Work](https://github.com/user-attachments/assets/d8b2dea9-b4ca-4738-aaa1-01168da0e7a7)
 
-## Way of working
+### Way of working
 ![WayOf](https://github.com/user-attachments/assets/413ff33f-0323-44f3-8b11-b9b5beb7c0f9)
 
-## Team
+### Team
 ![Team](https://github.com/user-attachments/assets/29b55619-7925-4edd-8ac2-b01a48b24a70)
 
-## Requirements
+### Requirements
 ![REQ](https://github.com/user-attachments/assets/e7745a1c-a02f-4483-8006-bf5168aed62f)
 
 
@@ -26,7 +26,7 @@
 
 | Alpha  |    Detalle     |
 | ------------- | ------------- |
-| ![image](https://github.com/user-attachments/assets/b2c3fffc-55ec-4bb0-9308-b6699b5f2228)| 1. sdsdsdsds <br>2.sdsdsdsdsds <br>3.dsdsdsdsdsdsd |
+| ![image](https://github.com/user-attachments/assets/b2c3fffc-55ec-4bb0-9308-b6699b5f2228)| 1.Los representantes ayudan al equipo. <br>2.Retroalimentación y decisiones oportunas proporcionadas. <br>3.dsdsdsdsdsdsd |
 | ![image](https://github.com/user-attachments/assets/24f5f40d-bc72-4f95-b95b-b3852f92855f)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/0a1544ec-8122-415b-8989-e0bf77e44f78)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/d464e955-5a3e-49fc-891f-2d9c9e2da8de)| Dtalle 1 djaskldjaskldjkasd |
