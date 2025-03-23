@@ -34,5 +34,5 @@
 | ![image](https://github.com/user-attachments/assets/75dfdd32-fcd6-4cc9-a53d-6881464776e4)| Debido a que no se ha terminado con la misión del proyecto, no se han concluido las responsabilidades de cada integrante. Debido a la composición del grupo y distribución de carga no ha sido necesario que los participantes asistan a otros grupos de trabajo o separaciones dentro del mismo grupo(ya que no existen en nuestro caso particular)  |
 | ![image](https://github.com/user-attachments/assets/79ab3c46-06c3-49e3-b8e7-671ec923416c)| Al no haber terminado el desarrollo todavía no se puede asociar el estado de testeable, fuera de las funcionalidades básicas que ya se encuentran disponibles(no son suficientes para lo propuesto) |
 
-##Dos mejores -> Software system y way of working(creo)
+## Dos mejores -> Software system y way of working(creo)
 
