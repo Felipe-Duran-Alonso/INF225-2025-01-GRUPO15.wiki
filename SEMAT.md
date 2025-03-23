@@ -26,7 +26,7 @@
 
 | Alpha  |    Detalle     |
 | ------------- | ------------- |
-| ![image](https://github.com/user-attachments/assets/b2c3fffc-55ec-4bb0-9308-b6699b5f2228)| 1.Los representantes ayudan al equipo. <br>2.Retroalimentación y decisiones oportunas proporcionadas. <br>3.Cambios comunicados prontamente. |
+| ![image](https://github.com/user-attachments/assets/b2c3fffc-55ec-4bb0-9308-b6699b5f2228)| 1.Los representantes ayudan al equipo. <br>2.Retroalimentación y decisiones oportunas proporcionadas. <br>3.Cambios comunicados prontamente. <br>Identificamos que el único stake es el cliente, como tal el no se ha involucrado activamente en el team.  Tampoco ha otorgado retroalimentacioin. |
 | ![image](https://github.com/user-attachments/assets/24f5f40d-bc72-4f95-b95b-b3852f92855f)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/0a1544ec-8122-415b-8989-e0bf77e44f78)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/d464e955-5a3e-49fc-891f-2d9c9e2da8de)| Dtalle 1 djaskldjaskldjkasd |
