@@ -3,5 +3,5 @@
 Los elementos trabajados son los siguientes:
 * ### Hito 1:
 1. [SEMAT.]()
-2. [Alphas.]()
+2. [Alphas relevantes.]()
 3. [Riesgos.]() 
