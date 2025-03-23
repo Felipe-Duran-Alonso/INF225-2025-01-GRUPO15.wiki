@@ -1,4 +1,7 @@
-Detalles en puntos criticos
+## Alphas 
+
+
+## Detalles en puntos criticos
 
 | Alpha  |    Detalle     |
 | ------------- | ------------- |
@@ -10,7 +13,5 @@ Detalles en puntos criticos
 | ![image](https://github.com/user-attachments/assets/75dfdd32-fcd6-4cc9-a53d-6881464776e4)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/79ab3c46-06c3-49e3-b8e7-671ec923416c)| Dtalle 1 djaskldjaskldjkasd |
 
-| Alpha  | Estado | Detalle |
-| ------------- | ------------- | ------------- |
-| StakeHolders| 3/6 | Dtalle 1 djaskldjaskldjkasd |
+
 
