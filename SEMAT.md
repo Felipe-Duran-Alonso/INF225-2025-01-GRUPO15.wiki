@@ -1,5 +1,26 @@
 ## Alphas 
 
+##Stakeholder
+![StakeOF](https://github.com/user-attachments/assets/a714dad7-c83b-4eb7-924f-d486dbbd5b60)
+
+##Oportunity
+![Oport](https://github.com/user-attachments/assets/4da8083e-2a05-4f79-9743-3e6da5ea9c07)
+
+##Software System
+![Soft](https://github.com/user-attachments/assets/226b2a7d-c923-4209-ba0d-c8fe8514d61e)
+
+##Work
+![Work](https://github.com/user-attachments/assets/d8b2dea9-b4ca-4738-aaa1-01168da0e7a7)
+
+##Way of working
+![WayOf](https://github.com/user-attachments/assets/413ff33f-0323-44f3-8b11-b9b5beb7c0f9)
+
+##Team
+![Team](https://github.com/user-attachments/assets/29b55619-7925-4edd-8ac2-b01a48b24a70)
+
+##Requirements
+![REQ](https://github.com/user-attachments/assets/e7745a1c-a02f-4483-8006-bf5168aed62f)
+
 
 ## Detalles en puntos criticos
 
