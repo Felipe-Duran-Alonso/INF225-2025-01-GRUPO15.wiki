@@ -32,7 +32,7 @@
 | ![image](https://github.com/user-attachments/assets/d464e955-5a3e-49fc-891f-2d9c9e2da8de)| debido a que el proyecto a sufrido de incertidumbre debido a peticiones que se salían de las capacidades actuales, el plan de desarrollo no ha podido ser claro, como tampoco la localización de riesgos. |
 | ![image](https://github.com/user-attachments/assets/afe3c0c2-af98-4a29-980b-06b502827ff8)| Dtalle 1 djaskldjaskldjkasd |
 | ![image](https://github.com/user-attachments/assets/75dfdd32-fcd6-4cc9-a53d-6881464776e4)| Dtalle 1 djaskldjaskldjkasd |
-| ![image](https://github.com/user-attachments/assets/79ab3c46-06c3-49e3-b8e7-671ec923416c)| Dtalle 1 djaskldjaskldjkasd |
+| ![image](https://github.com/user-attachments/assets/79ab3c46-06c3-49e3-b8e7-671ec923416c)| Al no haber terminado el desarrollo todavía no se puede asociar el estado de testeable, fuera de las funcionalidades básicas que ya se encuentran disponibles(no son suficientes para lo propuesto) |
 
 
 
