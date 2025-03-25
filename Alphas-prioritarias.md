@@ -18,6 +18,6 @@ Por otro lado, la arquitectura de software que se utilizará para el proyecto ta
 | **Adaptación al contexto** | detalle |
 | **Practicas y herramientas que permitan la colaboración** | detalle |
 
-Tenemos definidas prácticas y herramientas que vamos a utilizar, como por ejemplo el uso del framework Django, que viene bien para la creación de páginas web, a la misma vez, como se expreso antes también estamos de acuerdo en la utilización del modelo vista controlador, estas son algunas, de las herramientas y prácticas que estamos utilizando, por lo que para nosotros cumplimos con el criterio "Practices & tolos in use".
-Como grupo desde el principio estamos todos de acuerdo en las herramientas y prácticas a utilizar en el proyecto, de esta manera, consideramos que cumplicos con el criterio "Supported by team". 
+Tenemos definidas prácticas y herramientas que vamos a utilizar, como por ejemplo el uso del framework Django, que viene bien para la creación de páginas web, a la misma vez, como se expreso antes también estamos de acuerdo en la utilización del modelo vista controlador, estas son algunas, de las herramientas y prácticas que estamos utilizando, por lo que para nosotros cumplimos con el criterio "Practices & tolos in use".<br>
+Como grupo desde el principio estamos todos de acuerdo en las herramientas y prácticas a utilizar en el proyecto, de esta manera, consideramos que cumplicos con el criterio "Supported by team".<br> 
 Evaluamos que cumplíamos con el criterio de "Feedback mechanisms in place" ya que en el proyecto contamos con ayudantes y profesores que nos dan una retroalimentación sobre como va el proyecto, por eso mismo, consideramos que si contamos con estas mecánicas.
