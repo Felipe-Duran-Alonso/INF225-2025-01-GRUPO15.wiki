@@ -64,9 +64,9 @@ Usar servicios externos, separando las responsabilidades del sistema. Dejando as
 
 |    Riesgo     |    Exposición     |    
 | ------------- | ------------- |
-| Veracidad de la información plasmada en el boletín | alto, medio -> Medio alto |
-| Mal funcionamiento debido al manejo de archivos | medio, medio -> Medio |
-| Baja seguridad de datos | Medio bajo |
-| Alto nivel de centralización | Medio alto |
+| Veracidad de la información plasmada en el boletín | Impacto alto, Probabilidad media -> Medio alto |
+| Mal funcionamiento debido al manejo de archivos | Impacto medio, Probabilidad media -> Medio |
+| Baja seguridad de datos | Impacto medio, Probabilidad baja -> Medio bajo |
+| Alto nivel de centralización | Impacto alto, Probabilidad media -> Medio alto |
 
 __
