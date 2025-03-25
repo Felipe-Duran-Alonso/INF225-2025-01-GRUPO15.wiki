@@ -35,23 +35,26 @@ _Se evaluara si efectivamente el riesgo es real, ya que en algunos casos lo que 
 La base de datos no tiene implementada medidas de seguridad que aseguren la data, frente a externos.
 
 **2. Objetivo al que impacta:**
+Integridad de los datos, especialmente la durabilidad de los boletines.
 
 **3. Medidas de mitigación:**
-
+Aplicar medidas de encriptación o alojar los datos de forma externa al sistema (sistemas de cloud). 
 
 |    Impacto     |    Probabilidad de ocurrencia     |    Estado del riesgo     |     
 | ------------- | ------------- | ------------- |
-| | | |
+| Medio | Baja | No activo |
 
 
 ## Alto nivel de centralización. 
 **1. Descripción:**
+No se tiene separación en los responsables de las funciones del sistema. Al estar todo junto se hace vulnerable, tanto datos, como web y modelo de IA.
 
 **2. Objetivo al que impacta:**
+Seguridad general del sistema. 
 
 **3. Medidas de mitigación:**
-
+Usar servicios externos, separando las responsabilidades del sistema. Dejando así de tener la responsabilidad cargada en un solo nodo. 
 
 |    Impacto     |    Probabilidad de ocurrencia     |    Estado del riesgo     |     
 | ------------- | ------------- | ------------- |
-| | | |
+| Alto | Media | Activo pero no mitigado |
