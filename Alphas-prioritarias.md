@@ -14,7 +14,7 @@ Por otro lado, la arquitectura de software que se utilizará para el proyecto ta
 
 |    Criterio faltante    |    Plan de acción     |
 | ------------- | ------------- |
-| **Revisiones regulares** | detalle |
+| **Revisiones regulares** | 1. Establecer metas como grupo e individuales. <br>2. Definir reuniones grupales de forma periódica. <br>3. Enlistar tareas y definir lo esperado para las mismas (Revisar durante las reuniones).  |
 | **Adaptación al contexto** | detalle |
 | **Practicas y herramientas que permitan la colaboración** | detalle |
 
