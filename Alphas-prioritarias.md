@@ -15,8 +15,8 @@ Por otro lado, la arquitectura de software que se utilizará para el proyecto ta
 |    Criterio faltante    |    Plan de acción     |
 | ------------- | ------------- |
 | **Revisiones regulares** | 1. Establecer metas como grupo e individuales. <br>2. Definir reuniones grupales de forma periódica. <br>3. Enlistar tareas y definir lo esperado para las mismas (Revisar durante las reuniones).  |
-| **Adaptación al contexto** | De momento no se han visto cambios de contexto, pero para estar preparado para el mismo se aplicara lo siguiente.<br>1. Modularizacíon de código. <br>2. Modificación de la base (manejo de datos) para que reciba de mejor manera el cambio.   |
-| **Practicas y herramientas que permitan la colaboración** | detalle |
+| **Adaptación al contexto** | De momento no se han visto cambios de contexto, pero para estar preparado para el mismo se aplicará lo siguiente.<br>1. Modularizacíon de código. <br>2. Modificación de la base (manejo de datos) para que reciba de mejor manera el cambio.   |
+| **Practicas y herramientas que permitan la colaboración** | De momento se ha desarrollado el sistema sin sistema de control de versiones. Por lo mismo se espera comenzar a utilizar GIT, facilitando la codificación en paralelo y agilizando el proceso de desarrollo. |
 
 Tenemos definidas prácticas y herramientas que vamos a utilizar, como por ejemplo el uso del framework Django, que viene bien para la creación de páginas web, a la misma vez, como se expreso antes también estamos de acuerdo en la utilización del modelo vista controlador, estas son algunas, de las herramientas y prácticas que estamos utilizando, por lo que para nosotros cumplimos con el criterio "Practices & tolos in use".<br>
 Como grupo desde el principio estamos todos de acuerdo en las herramientas y prácticas a utilizar en el proyecto, de esta manera, consideramos que cumplimos con el criterio "Supported by team".<br> 
