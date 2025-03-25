@@ -58,3 +58,15 @@ Usar servicios externos, separando las responsabilidades del sistema. Dejando as
 |    Impacto     |    Probabilidad de ocurrencia     |    Estado del riesgo     |     
 | ------------- | ------------- | ------------- |
 | Alto | Media | Activo pero no mitigado |
+
+
+## Ordenamiento de riesgos.
+
+_Tomando en cuanta los siguientes pesos: Bajo = 1; Medio = 2; Alto = 3._ 
+
+|    Impacto     |    Indicador     |    
+| ------------- | ------------- |
+| Veracidad de la información plasmada en el boletín | 3*2 |
+| Mal funcionamiento debido al manejo de archivos | 2*2 |
+| Baja seguridad de datos | 2*1 |
+| Alto nivel de centralización | 3*2 |
