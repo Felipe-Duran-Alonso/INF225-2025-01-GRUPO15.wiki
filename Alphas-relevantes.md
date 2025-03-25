@@ -1,3 +1,3 @@
 ## Software system 
 
-## way of working(creo)
+## way of working
