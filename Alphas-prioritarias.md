@@ -2,11 +2,13 @@
 
 |    Criterio faltante    |    Plan de acción     |
 | ------------- | ------------- |
-| Características principales de la arquitectura fueron demostradas | 1. Esperar a que se terminen de implementar las funcionalidades básicas del programa requerido. <br>2. Testear dichas funcionalidades. <br>3. Cuantificar el grado de acierto en la seleccion de la arquitectura respecto a la naturaleza de la solucion. Por ejemplo tomar KPI de rendimiento.    |
-| Se ha probado el sistema y medido su rendimiento | detalle |
+| Características principales de la arquitectura fueron demostradas | 1. Esperar a que se terminen de implementar las funcionalidades básicas del programa requerido. <br>2. Testear dichas funcionalidades. <br>3. Cuantificar el grado de acierto en la seleccion de la arquitectura respecto a la naturaleza de la solución. Por ejemplo tomar KPI de rendimiento.    |
+| Se ha probado el sistema y medido su rendimiento | Al igual que el punto anterior se deberá esperar a implementar las funcionalidades básicas para empezar con dicho punto y así avanzar con el anterior. |
 | Se han demostrado las configuraciones criticas del Hardware | detalle |
 | Integración del sistema con su entorno | detalle |
 
+Como equipo lo que logramos terminar o avanzar mayormente fue en el frontend, lo que viene siendo las interfaces que verá el usuario, por esa misma razón es que ese criterio lo marcamos como que ya se realizó.
+Por otro lado, la arquitectura de software que se utilizará para el proyecto también está definida, por nuestra parte aplicaremos el modelo vista controlador, el cuál es un "NO se que era" que funciona eficazmente en la creación de páginas web.
 
 ## Way of working
 
