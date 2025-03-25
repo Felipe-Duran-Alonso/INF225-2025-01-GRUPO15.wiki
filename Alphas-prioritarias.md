@@ -8,7 +8,7 @@
 | **Integración del sistema con su entorno** | 1. Hacer mas amigable la interacción con el usuario. <br>2. Mejorar la jerarquía de roles en el sistema (administradores, super usuarios, etc) <br>3. Generar una guia para familizar con el uso al cliente. |
 
 Como equipo lo que logramos terminar o avanzar mayormente fue en el frontend, lo que viene siendo las interfaces que verá el usuario, por esa misma razón es que ese criterio lo marcamos como que ya se realizó.<br>
-Por otro lado, la arquitectura de software que se utilizará para el proyecto también está definida, por nuestra parte aplicaremos el modelo vista controlador, el cuál es un "NO se que era" que funciona eficazmente en la creación de páginas web.
+Por otro lado, la arquitectura de software que se utilizará para el proyecto también está definida, por nuestra parte aplicaremos el modelo vista controlador, el cuál es un patrón de diseño que funciona eficazmente en la creación de páginas web.
 
 ## Way of working
 
