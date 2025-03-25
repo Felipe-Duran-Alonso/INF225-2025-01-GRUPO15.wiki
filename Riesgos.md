@@ -69,4 +69,8 @@ Usar servicios externos, separando las responsabilidades del sistema. Dejando as
 | **Baja seguridad de datos** | Impacto medio, Probabilidad baja -> **Medio bajo** |
 | **Alto nivel de centralización** | Impacto alto, Probabilidad media -> **Medio alto** |
 
-__
+_En base a lo expuesto, el orden para abordar los riesgos será:_ 
+<br>_1. Veracidad de la información plasmada en el boletín_
+<br>_2. Alto nivel de centralización_
+<br>_3. Mal funcionamiento debido al manejo de archivos_
+<br>_4. Baja seguridad de datos_
