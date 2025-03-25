@@ -62,11 +62,11 @@ Usar servicios externos, separando las responsabilidades del sistema. Dejando as
 
 ## Ordenamiento de riesgos.
 
-_Tomando en cuanta los siguientes pesos: Bajo = 1; Medio = 2; Alto = 3._ 
-
-|    Impacto     |    Indicador     |    
+|    Riesgo     |    Exposición     |    
 | ------------- | ------------- |
-| Veracidad de la información plasmada en el boletín | 3*2 |
-| Mal funcionamiento debido al manejo de archivos | 2*2 |
-| Baja seguridad de datos | 2*1 |
-| Alto nivel de centralización | 3*2 |
+| Veracidad de la información plasmada en el boletín | alto, medio -> Medio alto |
+| Mal funcionamiento debido al manejo de archivos | medio, medio -> Medio |
+| Baja seguridad de datos | Medio bajo |
+| Alto nivel de centralización | Medio alto |
+
+__
