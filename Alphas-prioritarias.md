@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Características principales de la arquitectura fueron demostradas | 1. Esperar a que se terminen de implementar las funcionalidades básicas del programa requerido. <br>2. Testear dichas funcionalidades. <br>3. Cuantificar el grado de acierto en la seleccion de la arquitectura respecto a la naturaleza de la solución. Por ejemplo tomar KPI de rendimiento.    |
 | Se ha probado el sistema y medido su rendimiento | Al igual que el punto anterior se deberá esperar a implementar las funcionalidades básicas para empezar con dicho punto y así avanzar con el anterior. |
-| Se han demostrado las configuraciones criticas del Hardware | detalle |
+| Se han demostrado las configuraciones criticas del Hardware | Debido a que las especificaciones de HW fueron suministradas por el cliente y al no tener satisfechas sus necesidades, de momento no se puede estimar. Pero al igual que el punto anterior se esperara a testear, una vez hecho esto se realizara la siguiente. <br>1. Cuantificar requisitos en HW para una muestra acotada. <br>2. Estimar el trafico de datos y volumen de usuarios recurrentes del sistema. <br>3. Obtener requisitos mínimos recomendados para garantizar una buena experiencia usuaria y ver si se satisface con lo mencionado por el cliente.  |
 | Integración del sistema con su entorno | detalle |
 
 Como equipo lo que logramos terminar o avanzar mayormente fue en el frontend, lo que viene siendo las interfaces que verá el usuario, por esa misma razón es que ese criterio lo marcamos como que ya se realizó.
