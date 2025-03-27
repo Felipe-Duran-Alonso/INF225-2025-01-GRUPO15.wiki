@@ -28,7 +28,7 @@ Implementar una base de datos no relacional para el almacenamiento de archivos, 
 | ------------- | ------------- | ------------- |
 | Medio | Media | No activo |
 
-_Se evaluara si efectivamente el riesgo es real, ya que en algunos casos lo que se guarda en el atributo es el path y no el binario. En caso de darse el caso el riesgo se vería como abordado._
+_Se evaluara si efectivamente el riesgo es real, ya que en algunos casos lo que se guarda en el atributo es el path y no el binario. En caso de darse el caso el riesgo se vería abordado._
 
 ## Baja seguridad de datos. 
 **1. Descripción:**
