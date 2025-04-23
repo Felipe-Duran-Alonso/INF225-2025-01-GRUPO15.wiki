@@ -8,7 +8,7 @@ Los elementos trabajados son los siguientes:
 
 * ### Hito 1:
 1. [Actualización de documentación.]
-   * Objetivos y criterios de éxito.
+   * [Objetivos y criterios de éxito.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Objetivos-y-criterios-de-%C3%A9xito)
    * Actores relevantes.
    * Diagrama de contexto.
    * Modelo de dominio.
