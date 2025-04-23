@@ -1,4 +1,4 @@
-El usuario por parte de la FIA puede realizar varias acciones dentro del sistema, dependiendo de lo que necesite hacer y el rol que tenga dentro de la organización. (Con el fin de ilustrar la totalidad de las opciones se eligió uno que cubra todas) 
+El usuario por parte de la FIA puede realizar varias acciones dentro del sistema, dependiendo de lo que necesite hacer y el rol que tenga dentro de la organización. Con el fin de ilustrar la totalidad de las opciones se eligió un usuario que cubra todas.
 
 Por ejemplo, si entra al menú de fuentes de información, puede elegir qué función aplicar, como solicitar que se scrapeen nuevas fuentes web, ingresar una fuente nueva al repositorio de fuentes (localmente), modificar una fuente existente o incluso pedirle a la IA que resuma ciertas fuentes para agilizar la creación de contenidos (Una vez hecho esto, el sistema guarda el resumen generado por la IA, por lo que menciono el cliente se consultaran los resúmenes a la hora de generar boletines, para reducir los tiempos).
 
