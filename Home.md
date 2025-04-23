@@ -12,6 +12,6 @@ Los elementos trabajados son los siguientes:
    * Actores relevantes.
    * Diagrama de contexto.
    * Modelo de dominio.
-   * Proceso descrito por el cliente.
-2. [Historias de usuario.]()
+2. Proceso descrito por el cliente.
+3. [Historias de usuario.]()
 3. [...]() 
