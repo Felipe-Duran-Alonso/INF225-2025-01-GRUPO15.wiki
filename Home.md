@@ -6,7 +6,7 @@ Los elementos trabajados son los siguientes:
 2. [Alphas prioritarias.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Alphas-prioritarias)
 3. [Riesgos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Riesgos) 
 
-* ### Hito 1:
+* ### Hito 2:
 1. [Actualización de documentación.]
    * [Objetivos y criterios de éxito.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Objetivos-y-criterios-de-%C3%A9xito)
    * Actores relevantes.
