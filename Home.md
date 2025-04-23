@@ -12,6 +12,6 @@ Los elementos trabajados son los siguientes:
    * Actores relevantes.
    * Diagrama de contexto.
    * Modelo de dominio.
-2. Proceso descrito por el cliente.
+2. [Proceso descrito por el cliente.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Proceso)
 3. [Historias de usuario.]()
 3. [...]() 
