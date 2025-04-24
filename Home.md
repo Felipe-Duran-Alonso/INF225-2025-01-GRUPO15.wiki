@@ -9,7 +9,7 @@ Los elementos trabajados son los siguientes:
 * ### Hito 2:
 1. Actualización de documentación.
    * [Objetivos y criterios de éxito.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Objetivos-y-criterios-de-%C3%A9xito)
-   * Actores relevantes.
+   * [Actores relevantes.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Actores-relevantes-y-diagrama-de-contexto#los-actores-principales-del-entorno)
    * Diagrama de contexto.
    * Modelo de dominio.
 2. [Proceso descrito por el cliente.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Proceso)
