@@ -12,9 +12,11 @@ _Usando la herramienta de [planning poker](play.planningpoker.com)_
 | [Modificar boletín con WYSIWYG.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/5) |  _l_  |
 | [Exportar boletines en diferentes formatos de archivos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4) |  _xxl_  |
 
-Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es ---, por lo mismo se estableció el plan de acción:
-1. dfgdffsdfsdf
-2. dahsdklhaldad
-3. hsdjkahkdjasd
+Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Exportar boletines en diferentes formatos de archivos'_, por lo mismo se estableció el plan de acción:
+1. Seleccionar librería para realizar cambios en el tipo de archivo.
+2. Implementar funciones en el backend necesarias para hacer la transformación. 
+3. Generar las vistas a nivel de código, así como también el frontend. 
+4. Implementar los formularios necesarios para garantizar el correcto curso de la información. 
+
 
 _(Se ve plasmado en sub issues pertenecientes a la misma historia de usuario)_
