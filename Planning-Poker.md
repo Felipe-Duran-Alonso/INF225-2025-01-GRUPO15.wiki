@@ -17,6 +17,7 @@ Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Expo
 2. Implementar funciones en el backend necesarias para hacer la transformación. 
 3. Generar las vistas a nivel de código, así como también el frontend. 
 4. Implementar los formularios necesarios para garantizar el correcto curso de la información. 
+5. Revisar que sigan funcionando correctamente las opciones de descarga y visualización web implementadas hasta la fecha. 
 
 
 _(Se ve plasmado en sub issues pertenecientes a la misma historia de usuario)_
