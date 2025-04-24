@@ -11,7 +11,7 @@ Los elementos trabajados son los siguientes:
    * [Objetivos y criterios de éxito.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Objetivos-y-criterios-de-%C3%A9xito)
    * [Actores relevantes.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Actores-relevantes-y-diagrama-de-contexto#los-actores-principales-del-entorno)
    * [Diagrama de contexto.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Actores-relevantes-y-diagrama-de-contexto#gr%C3%A1ficamente-las-relaciones-quedar%C3%ADan-de-la-forma)
-   * Modelo de dominio.
+   * [Modelo de dominio.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Modelo-de-dominio)
 2. [Proceso descrito por el cliente.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Proceso)
 3. [Historias de usuario.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Historias-de-usuario)
 3. [...]() 
