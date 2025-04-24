@@ -1,4 +1,8 @@
-Los puntajes siguieron la siguiente escala: 
+Los puntajes siguieron la siguiente escala (distribuidos de forma creciente): 
+
+> xxs, xs, s, m, l, xl, xxl
+
+_Usando la herramienta de [planning poker](play.planningpoker.com)_
 
 |    Historia de usuario   |    Puntaje     |
 | ------------- | ------------- |
