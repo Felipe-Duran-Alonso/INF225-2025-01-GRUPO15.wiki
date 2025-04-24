@@ -15,4 +15,4 @@ Los elementos trabajados son los siguientes:
 2. [Proceso descrito por el cliente.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Proceso)
 3. [Historias de usuario.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Historias-de-usuario)
 4. [Planning poker](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Planning-Poker) 
-5. [Avances de código]()
+5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
