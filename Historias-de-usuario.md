@@ -1,4 +1,4 @@
-Se encuentran separadas según el hito respectivo. 
+> Se encuentran separadas según el hito respectivo. 
 
 ### Segunda entrega:
 1. [Integrar nuevas fuentes confiables.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1)
