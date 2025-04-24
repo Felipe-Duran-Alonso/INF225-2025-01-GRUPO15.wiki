@@ -21,3 +21,5 @@ Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Expo
 
 
 _(Se ve plasmado en  los [comentarios](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4#issuecomment-2826088695) pertenecientes a la misma historia de usuario)_
+
+> Nos decantamos como grupo en esta HU, para dar por finalizado el desarrollo de las funcionalidades básicas del modelo de datos del sistema (Considerando ingreso y acceso a la data). De esta forma en el consenso al que llegamos se planifico de forma tal que una vez terminado esto se comenzara a desarrollar las funcionalidades de valor para el sistema (implicadas ya en la confección del boletín).
