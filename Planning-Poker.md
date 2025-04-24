@@ -20,4 +20,4 @@ Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Expo
 5. Revisar que sigan funcionando correctamente las opciones de descarga y visualización web implementadas hasta la fecha. 
 
 
-_(Se ve plasmado en sub issues pertenecientes a la misma historia de usuario)_
+_(Se ve plasmado en  los [comentarios](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4#issuecomment-2826088695) pertenecientes a la misma historia de usuario)_
