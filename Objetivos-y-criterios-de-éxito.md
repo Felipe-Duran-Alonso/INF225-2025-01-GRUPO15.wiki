@@ -1,3 +1,5 @@
+> Se agregaron tanto objetivos como criterios extra, sobre los mencionados el semestre pasado. Sujeto a los nuevos requerimientos mencionados por el cliente.
+
 ### Objetivo
 Automatizar la generación de un boletín con el fin de reducir tiempo, según ciertas fuentes suministradas y mediante scrapeo web, sujeto a un formato de documento fijo o modificable a través del mismo sistema. Garantizar la seguridad de la data alojada en el sistema (credenciales y bases de datos). Acotar funcionalidades según los roles que tengan dentro de la organización.
 
