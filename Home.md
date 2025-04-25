@@ -7,7 +7,7 @@
 3. [Riesgos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Riesgos) 
 
 * ### Hito 2:
-   > Los artefactos modificados fueron: 
+   > _Los artefactos modificados fueron: 
     <br>-Objetivos y criterios de éxito:
         Se agregaron a los objetivos puntos en seguridad y clasificación de roles. 
         En los criterios de éxito se definieron matices que definirán la calidad de lo entregado, tomando en cuenta los nuevos requerimientos de fuentes, resúmenes, asignación de funciones por cada rol.
@@ -15,7 +15,7 @@
         Se incorpora una nueva entidad al modelo, 'Resúmenes'. La cual permitirá asociar las fuentes con los resúmenes. Se sumió que por transitividad se podrán asignar las fuentes al boletín. 
 <br>No se modifico: 
     <br>-Modelo de contexto y actores relevantes: 
-        No se modifico debido a que el modelo que teníamos ya era flexible a el tipo de cambios que propuso el cliente, al manejar los participes de forma mas global.
+        No se modifico debido a que el modelo que teníamos ya era flexible a el tipo de cambios que propuso el cliente, al manejar los participes de forma mas global._
 1. Actualización de documentación.
    * [Objetivos y criterios de éxito.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Objetivos-y-criterios-de-%C3%A9xito)
    * [Actores relevantes.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Actores-relevantes-y-diagrama-de-contexto#los-actores-principales-del-entorno)
