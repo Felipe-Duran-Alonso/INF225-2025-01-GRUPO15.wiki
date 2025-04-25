@@ -2,7 +2,7 @@ Los puntajes siguieron la siguiente escala (distribuidos de forma creciente):
 
 `xxs, xs, s, m, l, xl, xxl`
 
-> Usando la herramienta de [planning poker](play.planningpoker.com)
+> Usando la herramienta de play.planningpoker.com
 
 |    Historia de usuario   |    Puntaje     |
 | ------------- | ------------- |
