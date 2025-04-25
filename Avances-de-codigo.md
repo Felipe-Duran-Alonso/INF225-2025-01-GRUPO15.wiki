@@ -5,7 +5,7 @@ Se mantuvo toda la lógica de programa que se tenia anteriormente, referenciada 
 
 Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4), quedando parcialmente lista. Para esto se modifico la pantalla de visualización de boletines, agregando a esta la funcionalidad requerida (a posterior se usara la misma lógica desarrollada para enviar el documento por correo), de momento se agrego al PDF los formatos HTML y DOCX, a través de la librería _"fitz"_ y _"pdf2docx"_. 
 
-> Como ya se menciono el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema. 
+> Como ya se menciono, el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema. 
 
 Finalmente, mencionar que durante esta entrega no se logro utilizar el control de versiones satisfactoriamente, por lo que para la próxima entrega será algo prioritario. En complemento con el desarrollo del manejo de fuentes.
 
