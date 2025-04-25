@@ -1,4 +1,35 @@
 > Se encuentran separadas según el hito respectivo.
 
 ### Segunda entrega:
-Se mantuvo toda la logica de programa que se tenia anteriormente, referenciada en el [GitHub anterior](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#quinta-entrega), sumando a esto las siguientes menciones:
+Se mantuvo toda la lógica de programa que se tenia anteriormente, referenciada en el [GitHub anterior](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#quinta-entrega), sumando a esto las siguientes consideraciones:
+
+Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4), quedando parcialmente lista. Para esto se modifico la pantalla de visualización de boletines, agregando a esta la funcionalidad requerida (a posterior se usara la misma lógica desarrollada para enviar el documento por correo), de momento se agrego al PDF los formatos HTML y DOCX, a través de la librería _"fitz"_ y _"pdf2docx"_. 
+
+> Como ya se menciono el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema. 
+
+De forma general, la ejecución del programa esta condicionada por:
+1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/4cb6da0db054cca9682cea2eec5cb52c78bd9bfb/main_H5.zip) del proyecto.
+2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
+3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
+4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
+
+
+Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin". A su vez las siguientes credenciales se pueden usar como usuario de la FIA (de momento único).
+
+       Usuario: FIA
+
+       Clave: FIA123
+
+El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
+1. Python 3.12.5 y 3.10.12
+2. Django 5.1.2 y 4.1.1
+
+En caso de no tener las versiones correspondientes o las dependencias mencionadas con anterioridad se recomienda el uso de los siguientes comandos para windows: 
+
+       pip install django==5.1.2
+
+       winget install Python.Python.3 --version 3.12.5
+
+       pip install requests
+
+       pip install virtualenv
