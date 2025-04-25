@@ -16,11 +16,16 @@ Finalmente, mencionar que durante esta entrega no se logro utilizar el control d
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
 
 
-Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin". A su vez las siguientes credenciales se pueden usar como usuario de la FIA (de momento único).
+Para testear las distintas clases de usuarios, se recomienda seguir la siguiente guía:
 
-       Usuario: FIA
+| Tipo de usuario  | Usuario | Clave | Funciones disponibles |
+| ------------- | ------------- |------------- |------------- |
+| Súper usuario | FIA | FIA123 | Lo mismo que Staff pero permite cambiar configuraciones  |
+| Staff | Test | Prueba123 | Lo mismo que usuario sin permisos más modificación de requerimientos, administración de boletines y subir boletines  |
+| Sin permisos | Prueba | Clave123 | Lo mismo que usuario externo más ver y enviar requerimientos |
+| Usuario externo  | No califica | No califica | Únicamente ver boletines públicos  |
 
-       Clave: FIA123
+Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin". Posteriormente ingresar las credenciales expuestas de _"Súper usuario"_
 
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
 1. Python 3.12.5 y 3.10.12
