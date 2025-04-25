@@ -5,7 +5,7 @@ Se mantuvo toda la lógica de programa que se tenia anteriormente, referenciada 
 
 Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4), quedando parcialmente lista. Para esto se modifico la pantalla de visualización de boletines, agregando a esta la funcionalidad requerida (a posterior se usara la misma lógica desarrollada para enviar el documento por correo), de momento se agrego al PDF los formatos HTML y DOCX, a través de la librería _"fitz"_ y _"pdf2docx"_. 
 
-> Como ya se menciono, el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema. 
+> _Como ya se menciono, el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema._
 
 Finalmente, mencionar que durante esta entrega no se logro utilizar el control de versiones satisfactoriamente, por lo que para la próxima entrega será algo prioritario. En complemento con el desarrollo del manejo de fuentes.
 
@@ -25,7 +25,7 @@ Para testear las distintas clases de usuarios, se recomienda seguir la siguiente
 | Sin permisos | Prueba | Clave123 | Lo mismo que usuario externo más ver y enviar requerimientos |
 | Usuario externo  | No califica | No califica | Únicamente ver boletines públicos  |
 
-> Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin". Posteriormente ingresar las credenciales expuestas de _"Súper usuario"_
+> _Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin". Posteriormente ingresar las credenciales expuestas de "Súper usuario"._
 
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
 1. Python 3.12.5 y 3.10.12
