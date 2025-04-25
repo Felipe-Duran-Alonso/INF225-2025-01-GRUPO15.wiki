@@ -9,7 +9,7 @@ Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://git
 
 Finalmente, mencionar que durante esta entrega no se logro utilizar el control de versiones satisfactoriamente, por lo que para la próxima entrega será algo prioritario. En complemento con el desarrollo del manejo de fuentes.
 
-De forma general, la ejecución del programa esta condicionada por:
+**De forma general, para su correcta ejecución:**
 1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/4cb6da0db054cca9682cea2eec5cb52c78bd9bfb/main_H5.zip) del proyecto.
 2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
