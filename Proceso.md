@@ -12,6 +12,6 @@ Finalmente, si el usuario entra a la configuración de boletines, puede seleccio
 
 Se plasma el proceso en el siguiente esquema:
 ![Diagrama en blanco](https://github.com/user-attachments/assets/8252c6db-5e46-4658-9f84-d9a604d235de)
-_Se realizo pensando en un usuario el cual tenga acceso a todas las funcionalidades privadas del sistema._
 
-_Se omitió el flujo del programa por parte del usuario externo, ya que se mantiene según lo solicitado previamente._ 
+>Se realizo pensando en un usuario el cual tenga acceso a todas las funcionalidades privadas del sistema.
+<br>Se omitió el flujo del programa por parte del usuario externo, ya que se mantiene según lo solicitado previamente.
