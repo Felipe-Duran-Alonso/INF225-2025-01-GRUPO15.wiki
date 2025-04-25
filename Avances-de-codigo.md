@@ -10,7 +10,7 @@ Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://git
 Finalmente, mencionar que durante esta entrega no se logro utilizar el control de versiones satisfactoriamente, por lo que para la próxima entrega será algo prioritario. En complemento con el desarrollo del manejo de fuentes.
 
 **De forma general, para su correcta ejecución:**
-1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/4cb6da0db054cca9682cea2eec5cb52c78bd9bfb/main_H5.zip) del proyecto.
+1. Abrir la terminal en la ubicación del [archivo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/92b51bcf27638a82d677dc48daf255e55bfe1c51/mainHito2.zip) del proyecto.
 2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
