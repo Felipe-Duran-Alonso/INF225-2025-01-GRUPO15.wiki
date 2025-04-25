@@ -35,3 +35,7 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
        pip install requests
 
        pip install virtualenv
+
+       pip install PyMuPDF
+
+       pip install pdf2docx
