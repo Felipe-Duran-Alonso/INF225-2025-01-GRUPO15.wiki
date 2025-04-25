@@ -7,6 +7,8 @@ Se trabajo en la [HU de exportación en diferentes tipos de archivo](https://git
 
 > Como ya se menciono el avance de esta HU ayudara a la implementación de WYSIWYG en el sistema. 
 
+Finalmente, mencionar que durante esta entrega no se logro utilizar el control de versiones satisfactoriamente, por lo que para la próxima entrega será algo prioritario. En complemento con el desarrollo del manejo de fuentes.
+
 De forma general, la ejecución del programa esta condicionada por:
 1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/4cb6da0db054cca9682cea2eec5cb52c78bd9bfb/main_H5.zip) del proyecto.
 2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
