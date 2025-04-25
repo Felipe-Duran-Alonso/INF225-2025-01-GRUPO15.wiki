@@ -20,7 +20,7 @@ Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Expo
 5. Revisar que sigan funcionando correctamente las opciones de descarga y visualización web implementadas hasta la fecha. 
 
 
-_(Se ve plasmado en  los [comentarios](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4#issuecomment-2826088695) pertenecientes a la misma historia de usuario)_
+>_Se ve plasmado en  los [comentarios](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4#issuecomment-2826088695) pertenecientes a la misma historia de usuario_
 
-> Nos decantamos como grupo en esta HU, para dar por finalizado el desarrollo de las funcionalidades básicas del modelo de datos del sistema (Considerando ingreso y acceso a la data). De esta forma en el consenso al que llegamos se planifico de forma tal que una vez terminado esto se comenzara a desarrollar las funcionalidades de valor para el sistema (implicadas ya en la confección del boletín).<br>
+ Nos decantamos como grupo en esta HU, para dar por finalizado el desarrollo de las funcionalidades básicas del modelo de datos del sistema (Considerando ingreso y acceso a la data). De esta forma en el consenso al que llegamos se planifico de forma tal que una vez terminado esto se comenzara a desarrollar las funcionalidades de valor para el sistema (implicadas ya en la confección del boletín).<br>
 La posibilidad de exportar los boletines en distintos formatos (PDF, Word, HTML) permite adaptarse a las necesidades de distintos públicos objetivo, facilitando su acceso, distribución y reutilización en diversos contextos profesionales. Esta funcionalidad aporta un valor inmediato y tangible, mejorando la experiencia del usuario y ampliando el impacto del boletín.
