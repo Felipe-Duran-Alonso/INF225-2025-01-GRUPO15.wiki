@@ -44,3 +44,9 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
        pip install PyMuPDF
 
        pip install pdf2docx
+
+
+### Tercera entrega:
+
+Se mantuvo la lógica principal del programa, mencionada hasta la entrega anterior, agregando los siguientes matices:
+Se trabajo sobre la HU de manejo de fuentes, dejando en este caso listas las funcionalidades básicas. Se realizo el modelo de datos que se presentara a posteriori, así como también las interfaces necesarias para interactuar con la base de datos. En cuanto a la confección de resúmenes de fuentes, de momento se empleó gpt4all ya que facilita el acceso a IA de manera local, sin tener que tener dependencias de compiladores o paquetes de desarrollo en c++, lo cual genero problemas durante el desarrollo (Inicialmente se había optado por llama-cpp)
