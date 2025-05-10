@@ -55,3 +55,23 @@ Se trabajo sobre la [HU de manejo de fuentes](https://github.com/Felipe-Duran-Al
 1. Fuentes:
    1. Enlace (*String*): Contiene el acceso a los datos, en este caso links.
    2. Estado (*Int*): Contiene el estado de activación de la fuente asociada. En caso de valer 1 representaría que se encuentra activa. En caso de 0, la fuente se encuentra inhabilitada. Finalmente, de valer -1 la fuente se encontraría inhabilitada y aparte se requiere revisión de la misma (Se usa como flag).
+
+Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaron respecto a la version anterior quedando de la siguiente forma:
+
+       pip install django==5.1.2
+
+       winget install Python.Python.3 --version 3.12.5
+
+       pip install requests
+
+       pip install virtualenv
+
+       pip install PyMuPDF
+
+       pip install pdf2docx
+
+       pip install gpt4all
+
+       pip install huggingface_hub
+
+       huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
