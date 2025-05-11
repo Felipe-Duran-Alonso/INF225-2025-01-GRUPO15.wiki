@@ -52,13 +52,21 @@ Se mantuvo la lógica principal del programa, mencionada hasta la entrega anteri
 
 Se trabajo sobre la [HU de manejo de fuentes](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1#issue-3012606794), dejando en este caso listas las funcionalidades básicas. Se realizo el modelo de datos que se presentara a posteriori, así como también las interfaces necesarias para interactuar con la base de datos. En cuanto a la confección de resúmenes de fuentes, de momento se empleó gpt4all ya que facilita el acceso a IA de manera local, sin tener que tener dependencias de compiladores o paquetes de desarrollo en c++, lo cual genero problemas durante el desarrollo (Inicialmente se había optado por llama-cpp).
 
-Respecto al modelo de IA, se deben configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_. Dichas variables sirven para identificar los archivos del modelo empleado, por ahora _'Llama3'_, esto permite correr el motor de inteligencia artificial directamente dentro del equipo. Finalmente mencionar que se genero una vista intermedia, la cual permite testear la generación de resúmenes de forma mas sencilla. 
-
 > _Con el fin de avanzar en otros objetivos funcionales se avanzo en la funcionalidad de fuentes. Pausando temporalmente el perfeccionamiento de la descarga de distintos tipos de archivos para el boletín._
 
 1. Fuentes:
    1. Enlace (*String*): Contiene el acceso a los datos, en este caso links.
    2. Estado (*Int*): Contiene el estado de activación de la fuente asociada. En caso de valer 1 representaría que se encuentra activa. En caso de 0, la fuente se encuentra inhabilitada. Finalmente, de valer -1 la fuente se encontraría inhabilitada y aparte se requiere revisión de la misma (Se usa como flag).
+
+2. Resúmenes:
+   1. Fuente (*Int*): Clave foránea que relaciona el resumen a una fuente de información registrada.
+   2. Temas clave (*String*): Lista de palabras clave que ayudaran a recorrer de forma mas eficiente y por ende encontrar las fuentes de forma optima.
+   3. Resumen (*String*): Resumen completo realizado por la IA.
+   2. Estado (*Int*): Permite saber si dicho resumen se mantiene o no activo, de esta forma se pueden deshabilitar fuentes que no convenga seguir utilizando.
+
+> _La entidad de Resumen se realizo únicamente de forma conceptual, se espera que en la siguiente entrega se implemente a nivel de código._
+
+Respecto al modelo de IA, se deben configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_. Dichas variables sirven para identificar los archivos del modelo empleado, por ahora _'Llama3'_, esto permite correr el motor de inteligencia artificial directamente dentro del equipo. Finalmente mencionar que se genero una vista intermedia, la cual permite testear la generación de resúmenes de forma mas sencilla. 
 
 Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaron respecto a la versión anterior, agregando las siguientes:
 
