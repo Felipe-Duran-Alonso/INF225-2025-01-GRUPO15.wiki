@@ -63,3 +63,5 @@ Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaro
        pip install huggingface_hub
 
        huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
+
+Respecto al modelo de IA, se deben configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_. Dichas variables sirven para identificar los archivos del modelo empleado, por ahora _'Llama3'_, esto permite correr el motor de inteligencia artificial directamente dentro del equipo. Finalmente mencionar que se genero una vista intermedia, la cual permite testear la generación de resúmenes de forma mas sencilla. 
