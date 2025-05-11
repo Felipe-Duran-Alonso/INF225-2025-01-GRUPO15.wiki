@@ -30,4 +30,4 @@
 1. [dddddddd.]()
 2. [ddddddddddd.]()
 3. [dddddddd.]() 
-4. [Avances de código]()
+4. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
