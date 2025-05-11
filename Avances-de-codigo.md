@@ -65,3 +65,6 @@ Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaro
        pip install huggingface_hub
 
        huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
+
+
+En cuanto a la ejecución del programa, se sigue con las mismas instrucciones mencionadas en la entrega anterior.
