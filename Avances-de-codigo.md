@@ -52,6 +52,8 @@ Se mantuvo la lógica principal del programa, mencionada hasta la entrega anteri
 
 Se trabajo sobre la [HU de manejo de fuentes](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1#issue-3012606794), dejando en este caso listas las funcionalidades básicas. Se realizo el modelo de datos que se presentara a posteriori, así como también las interfaces necesarias para interactuar con la base de datos. En cuanto a la confección de resúmenes de fuentes, de momento se empleó gpt4all ya que facilita el acceso a IA de manera local, sin tener que tener dependencias de compiladores o paquetes de desarrollo en c++, lo cual genero problemas durante el desarrollo (Inicialmente se había optado por llama-cpp).
 
+Respecto al modelo de IA, se deben configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_. Dichas variables sirven para identificar los archivos del modelo empleado, por ahora _'Llama3'_, esto permite correr el motor de inteligencia artificial directamente dentro del equipo. Finalmente mencionar que se genero una vista intermedia, la cual permite testear la generación de resúmenes de forma mas sencilla. 
+
 1. Fuentes:
    1. Enlace (*String*): Contiene el acceso a los datos, en este caso links.
    2. Estado (*Int*): Contiene el estado de activación de la fuente asociada. En caso de valer 1 representaría que se encuentra activa. En caso de 0, la fuente se encuentra inhabilitada. Finalmente, de valer -1 la fuente se encontraría inhabilitada y aparte se requiere revisión de la misma (Se usa como flag).
@@ -63,5 +65,3 @@ Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaro
        pip install huggingface_hub
 
        huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
-
-Respecto al modelo de IA, se deben configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_. Dichas variables sirven para identificar los archivos del modelo empleado, por ahora _'Llama3'_, esto permite correr el motor de inteligencia artificial directamente dentro del equipo. Finalmente mencionar que se genero una vista intermedia, la cual permite testear la generación de resúmenes de forma mas sencilla. 
