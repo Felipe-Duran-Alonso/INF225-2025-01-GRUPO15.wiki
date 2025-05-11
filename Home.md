@@ -25,3 +25,9 @@
 3. [Historias de usuario.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Historias-de-usuario)
 4. [Planning poker](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Planning-Poker) 
 5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
+
+* ### Hito 3:
+1. [SEMAT.]()
+2. [Alphas prioritarias.]()
+3. [Riesgos.]() 
+4. [Avances de código]()
