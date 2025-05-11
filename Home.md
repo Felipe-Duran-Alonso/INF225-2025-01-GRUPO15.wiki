@@ -27,7 +27,7 @@
 5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
 
 * ### Hito 3:
-1. [SEMAT.]()
-2. [Alphas prioritarias.]()
-3. [Riesgos.]() 
+1. [dddddddd.]()
+2. [ddddddddddd.]()
+3. [dddddddd.]() 
 4. [Avances de código]()
