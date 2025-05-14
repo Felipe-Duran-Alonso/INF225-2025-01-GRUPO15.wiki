@@ -27,7 +27,7 @@
 5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
 
 * ### Hito 3:
-1. [dddddddd.]()
+1. [Casos de Prueba](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Casos-de-prueba)
 2. [ddddddddddd.]()
 3. [dddddddd.]() 
 4. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
