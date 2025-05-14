@@ -1,6 +1,9 @@
 A la hora de modificar requerimientos, a partir de los test descubrimos que se podía dejar un campo completamente vacío, lo cual no debería ser posible.
 Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerimiento.
 
+Para un texto que se pase, este debe generarse independiente de su formato. Para ello pasaremos un mismo texto en distintos formatos y deben ser resumidos de forma exitosa.
+
+Para un texto que cumpla con la justa cantidad de tokens debe poder ser resumido.
 <table>
   <thead>
     <tr>
