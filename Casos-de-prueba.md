@@ -15,7 +15,7 @@ Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerim
     <tr>
       <td rowspan="2">Vista editar requerimientos</td>
       <td>1</td>
-      <td>Seleccionar un requerimiento y dejar el campo "Objetivo" vacío</td>
+      <td>Seleccionar un requerimiento y modificar el campo "Objetivo" dejándolo vacío</td>
       <td>El sistema debería bloquear el guardado y mostrar un mensaje de error, por ejemplo "No puede quedar el campo vacío"</td>
       <td>Vista de edición de requerimiento, validando que el campo "Objetivo" no pueda ser vacío</td>
     </tr>
