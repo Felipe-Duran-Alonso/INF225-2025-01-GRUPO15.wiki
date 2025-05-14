@@ -16,30 +16,30 @@ Para un texto que cumpla con la justa cantidad de tokens debe poder ser resumido
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Vista editar requerimientos</td>
+      <td rowspan="2">Vista editar_requerimientos</td>
       <td>1</td>
       <td>Seleccionar un requerimiento y modificar el campo "Objetivo" dejándolo vacío</td>
       <td>El sistema debería bloquear el guardado y mostrar un mensaje de error, por ejemplo "No puede quedar el campo vacío"</td>
-      <td>Vista de edición de requerimiento, validando que el campo "Objetivo" no pueda ser vacío</td>
+      <td>En la interfaz de modificar requerimientos, el usuario selecciona un requerimiento existente, modifica el campo "Objetivo" dejandolo vacío e intenta guardar los cambios.</td>
     </tr>
     <tr>
       <td>2</td>
       <td>Seleccionar un requerimiento existente y hacer click en el boton de eliminar</td>
       <td>El requerimiento debe ser eliminado satisfactoriamente de la base de datos y no debe estar presente en la lista de requerimientos</td>
-      <td>En la página de "Modificar requerimientos" se presenta una lista con requerimientos creados previamente. El usuario hace click en el botón de eliminar asociado. Esta acción debería activar la lógica correspondiente en el backend para eliminar el requerimiento seleccionado de la base de datos y actualizar la interfaz para reflejar el cambio.</td>
+      <td>En la página de "Modificar requerimientos, se muestra una lista de requerimientos existentes. El usuario hace click en el botón de eliminar asociado al requerimiento.</td>
     </tr>
     <tr>
-      <td rowspan="2">Endpoint 2</td>
+      <td rowspan="2">IA de resúmen de texto</td>
       <td>3</td>
-      <td>Seleccionar otro requerimiento y cambiar el campo "Objetivo"</td>
-      <td>El sistema debería guardar los cambios correctamente</td>
-      <td>Vista de edición de requerimiento, validando que el campo "Objetivo" pueda modificarse correctamente</td>
+      <td>Pasar un texto que combine distintos codificaciones(por ejemplo, UTF-8, ISO8859-1) para que la IA lo resuma</td>
+      <td>El texto resumido correcta y coherentemente sin importar el formato pasado</td>
+      <td>En la interfaz web de "Resumir" el usuario procede a introducir contenido de texto que incluye diferentes codificaciones.</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>Otro input aquí</td>
-      <td>Otra salida esperada</td>
-      <td>Otro contexto de ejecución aquí</td>
+      <td>Pasar un texto largo (aproximadamente mayor a 1500 palabras) para que la IA lo resuma</td>
+      <td>Un resúmen correcto y coherente sobre el texto enviado</td>
+      <td>En la interfaz web de "Resumir" el usuario procede a introducir contenido de texto largo (aprox. mayor o igual a 1500 palabras).</td>
     </tr>
   </tbody>
 </table>
