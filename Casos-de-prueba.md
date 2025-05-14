@@ -1,20 +1,11 @@
 A la hora de modificar requerimientos, a partir de los test descubrimos que se podía dejar un campo completamente vacío, lo cual no debería ser posible.
 Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerimiento.
 
-| Endpoint | Número caso de prueba |    Input   |    Salida esperada     |       Contexto de ejecución     |      
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Vista editar requerimientos | 1 | Seleccionar un requerimiento y dejar el campo "Objetivo" vacío |  El sistema debería bloquear el guardado y mostrar un mensaje de error, por ejemplo "No puede quedar el campo vacío"  | Vista de edición de requerimiento, validando que el campo "Objetivo" no pueda ser vacío | 
-|  |  |  |    |  | 
-|  |  |  |    |  | 
-|  |  |  |    |  | 
-
-
-
 <table>
   <thead>
     <tr>
       <th>Endpoint</th>
-      <th>Número</th>
+      <th>Número caso de prueba</th>
       <th>Input</th>
       <th>Salida esperada</th>
       <th>Contexto de ejecución</th>
@@ -22,7 +13,7 @@ Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerim
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Endpoint 1</td>
+      <td rowspan="2">Vista editar requerimientos</td>
       <td>1</td>
       <td>Seleccionar un requerimiento y dejar el campo "Objetivo" vacío</td>
       <td>El sistema debería bloquear el guardado y mostrar un mensaje de error, por ejemplo "No puede quedar el campo vacío"</td>
