@@ -31,9 +31,9 @@ Para un texto que cumpla con la justa cantidad de tokens debe poder ser resumido
     <tr>
       <td rowspan="2">IA de resúmen de texto</td>
       <td>3</td>
-      <td>Pasar un texto que combine distintos codificaciones(por ejemplo, UTF-8, ISO8859-1) para que la IA lo resuma</td>
-      <td>El texto resumido correcta y coherentemente sin importar el formato pasado</td>
-      <td>En la interfaz web de "Resumir" el usuario procede a introducir contenido de texto que incluye diferentes codificaciones.</td>
+      <td>Pasar un texto que contenga diferentes carácteres especiales (por ejemplo, ñ, acentos, emojis, formulas matemáticas) para que la IA lo resuma</td>
+      <td>El texto resumido correctamente y de manera coherente sin importar los caracteres especiales presentes</td>
+      <td>En la interfaz web de "Resumir" el usuario procede a introducir contenido de texto que contiene una mezcla de caracteres especiales como acentos, emojis, etc.</td>
     </tr>
     <tr>
       <td>4</td>
