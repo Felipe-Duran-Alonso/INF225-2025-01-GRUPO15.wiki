@@ -3,7 +3,7 @@ Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerim
 
 |    Input   |    Salida esperada     |       Contexto de ejecución     |      
 | ------------- | ------------- | ------------- |
-|  |  _xxl_  |  | 
-|  |  _xxl_  |  | 
-|  |  _xxl_  |  | 
-|  |  _xxl_  |  | 
+| Seleccionar un requerimiento y dejar el campo "Objetivo" vacío |  El sistema debería bloquear el guardado y mostrar un mensaje de error, por ejemplo "No puede quedar el campo vacío"  | Vista de edición de requerimiento, validando que el campo "Objetivo" no pueda ser vacío | 
+|  |    |  | 
+|  |    |  | 
+|  |    |  | 
