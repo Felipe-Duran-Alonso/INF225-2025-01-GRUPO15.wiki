@@ -23,7 +23,7 @@ Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerim
       <td>2</td>
       <td>Seleccionar un requerimiento existente y hacer click en el boton de eliminar</td>
       <td>El requerimiento debe ser eliminado satisfactoriamente de la base de datos y no debe estar presente en la lista de requerimientos</td>
-      <td>El usuario tiene un requerimiento visible en la lista, </td>
+      <td>En la interfaz de edición de requerimientos se tiene una lista de requerimientos. El usuario interactúa con la opción de eliminar un requerimiento específico.</td>
     </tr>
     <tr>
       <td rowspan="2">Endpoint 2</td>
