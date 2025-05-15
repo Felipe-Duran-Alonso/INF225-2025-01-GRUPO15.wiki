@@ -1,8 +1,3 @@
-A la hora de modificar requerimientos, a partir de los test descubrimos que se podía dejar un campo completamente vacío, lo cual no debería ser posible.
-Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerimiento.
-
-Para un texto que se pase, este debe generarse independiente de su formato. Para ello pasaremos un mismo texto en distintos formatos y deben ser resumidos de forma exitosa.
-
 Antes de continuar, es necesario aclarar que para los test que realizamos, definimos como endpoints las vistas internas de django (vistas hechas en el archivo view.py) que contienen solicitudes HTTP (GET O POST) al no poseer una API como tal. Las respuestas entregadas no lo hacen en formato JSON como lo haría una API típica, sino que devuelven una página HTML renderizada con render() o realizan redirecciones con redirect(), con esta característica podemos continuar con el testeo y planificar los casos de prueba.
 
 <table>
