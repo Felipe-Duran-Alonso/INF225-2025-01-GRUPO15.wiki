@@ -33,7 +33,7 @@ Antes de continuar, es necesario aclarar que para los test que realizamos, defin
     </tr>
     <tr>
       <td>4</td>
-      <td>Pasar un texto largo (aproximadamente mayor a 1500 palabras) para que la IA lo resuma</td>
+      <td>Pasar un texto largo (aproximadamente mayor a 2500 palabras) para que la IA lo resuma</td>
       <td>Un resúmen correcto y coherente sobre el texto enviado</td>
       <td>En la interfaz web de "Resumir" el usuario procede a introducir contenido de texto largo (aprox. mayor o igual a 1500 palabras).</td>
     </tr>
