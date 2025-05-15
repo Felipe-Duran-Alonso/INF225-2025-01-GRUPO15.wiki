@@ -4,6 +4,7 @@
 
  Este test verifica que el sistema permita modificar el campo "Objetivo" de un requerimiento estableciendo su valor como una cadena vacía ("").
 Pasos ejecutados:
+
 > 1. Se simula un primer POST para activar la edición del campo "Objetivo"
 > 2. Luego, se envía un segundo POST con el nuevo valor del formulario, donde se establece el campo "Objetivo" como vacío.
 > 3. Se verifica que el campo "Objetivo" efectivamente haya quedado vacío.
