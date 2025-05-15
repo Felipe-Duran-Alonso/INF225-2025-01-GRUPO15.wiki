@@ -6,6 +6,6 @@
 
 **Endpoint 2: IA resumen de texto**
 
-*Caso de prueba 3: Texto con caracteres especiales
+* Caso de prueba 3: Texto con caracteres especiales
 
-*Caso de prueba 4: Texto largo
+* Caso de prueba 4: Texto largo
