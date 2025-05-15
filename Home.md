@@ -28,6 +28,6 @@
 
 * ### Hito 3:
 1. [Casos de Prueba](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Casos-de-prueba)
-2. [ddddddddddd.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Resultados-de-los-casos-de-prueba)
+2. [Resultados.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Resultados-de-los-casos-de-prueba)
 3. [dddddddd.]() 
 4. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
