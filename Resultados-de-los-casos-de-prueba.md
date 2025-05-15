@@ -34,7 +34,7 @@ Pasos ejecutados:
 > 4. Se obtiene el resumen generado por la IA desde el contexto de la respuesta.
 > 5. Se verifica que el resumen generado sea correcto.
 
-Resultado esperado: 
+Resultado del test: El test demuestra que al enviar el texto con caracteres especiales, la IA es capaz de procesarlo correctamente.
 
 * Caso de prueba 4 - Texto largo:
 
