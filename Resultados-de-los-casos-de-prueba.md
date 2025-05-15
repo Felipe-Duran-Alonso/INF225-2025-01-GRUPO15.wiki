@@ -26,3 +26,13 @@ Resultado del test: El test confirma que el requerimiento fue eliminado exitosam
 * Caso de prueba 3 - Texto con caracteres especiales:
 
 * Caso de prueba 4 - Texto largo:
+
+Este test verifica el comportamiento de la IA al enviarle un texto largo para que lo resuma.
+
+Pasos ejecutados:
+> 1. Se genera un texto extenso (3000 palabras)
+> 2. Se realiza un POST a la vista correspondiente enviando el texto generado.
+> 3. Se comprueba que la respuesta del servidor tiene código de estado 200, lo cual indica que la página no se cae y responde correctamente.
+> 4. Se analiza el contenido de la respuesta para verificar si la IA retornó un mensaje de error (se busca la cadena "ERROR:" en la respuesta).
+
+Resultado del test: El test demuestra que al enviar un texto largo, el sistema no presenta fallos de ejecución (la vista responde con estado 200), pero la IA devuelve un mensaje de error. Esto indica que actualmente el sistema no es capaz de procesar correctamente textos largos para generar un resumen, lo cual representa una limitación funcional que debe ser abordada.
