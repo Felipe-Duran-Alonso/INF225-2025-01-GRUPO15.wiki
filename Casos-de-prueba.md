@@ -3,7 +3,8 @@ Al editar un requerimiento, el cambio realizado debe hacer efecto en el requerim
 
 Para un texto que se pase, este debe generarse independiente de su formato. Para ello pasaremos un mismo texto en distintos formatos y deben ser resumidos de forma exitosa.
 
-Para un texto que cumpla con la justa cantidad de tokens debe poder ser resumido.
+Antes de continuar, es necesario aclarar que para los test que realizamos, definimos como endpoints las vistas internas de django (vistas hechas en el archivo view.py) que contienen solicitudes HTTP (GET O POST) al no poseer una API como tal. Las respuestas entregadas no lo hacen en formato JSON como lo haría una API típica, sino que devuelven una página HTML renderizada con render() o realizan redirecciones con redirect(), con esta característica podemos continuar con el testeo y planificar los casos de prueba.
+
 <table>
   <thead>
     <tr>
