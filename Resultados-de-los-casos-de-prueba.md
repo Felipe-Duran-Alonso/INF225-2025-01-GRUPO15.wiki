@@ -12,7 +12,7 @@ Resultado del test: El test demuestra que el campo "Objetivo" al ser modificado,
 
 * Caso de Prueba 2 - Eliminar un requerimiento existente:
 
-Este testo verifica que el sistema permita eliminar correctamente un requerimiento existente.
+Este test verifica que el sistema permita eliminar correctamente un requerimiento existente.
 
 Pasos ejecutados:
 > 1. Se simula un POST indicando la intención de eliminar el requerimiento.
