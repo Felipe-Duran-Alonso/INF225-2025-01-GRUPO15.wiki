@@ -25,7 +25,16 @@ Resultado del test: El test confirma que el requerimiento fue eliminado exitosam
 
 * Caso de prueba 3 - Texto con caracteres especiales:
 
+Este test verifica que la IA para resumir texto procese correctamente entradas que contengan caracteres especiales como acentos, ñ, emojis y símbolos matemáticos.
 
+Pasos ejecutados:
+> 1. Se define un texto que contiene distintos caracteres especiales y símbolos.
+> 2. Se realiza un POST a la vista correspondiente enviando el texto generado.
+> 3. Se comprueba que la respuesta del servidor tenga código de estado 200 (la página se procesa sin errores).
+> 4. Se obtiene el resumen generado por la IA desde el contexto de la respuesta.
+> 5. Se verifica que el resumen generado sea correcto.
+
+Resultado esperado: 
 
 * Caso de prueba 4 - Texto largo:
 
