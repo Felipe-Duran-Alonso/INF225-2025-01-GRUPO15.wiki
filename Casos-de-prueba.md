@@ -1,4 +1,4 @@
-Antes de continuar, es necesario aclarar que para los test que realizamos, definimos como endpoints las vistas internas de django (vistas hechas en el archivo view.py) que contienen solicitudes HTTP (GET O POST) al no poseer una API como tal. Las respuestas entregadas no lo hacen en formato JSON como lo haría una API típica, sino que devuelven una página HTML renderizada con render() o realizan redirecciones con redirect(), con esta característica podemos continuar con el testeo y planificar los casos de prueba.
+Antes de continuar, es necesario aclarar que para los test que realizamos, definimos como endpoints las vistas internas de django (vistas hechas en el archivo view.py) que contienen solicitudes HTTP (GET O POST) al no poseer una API como tal. Las respuestas entregadas no lo hacen en formato JSON como lo haría una API típica, sino que devuelven una página HTML renderizada con render() o realizan redirecciones con redirect(), con esta característica podemos continuar con el testeo, definir endpoints y planificar los casos de prueba.
 
 <table>
   <thead>
