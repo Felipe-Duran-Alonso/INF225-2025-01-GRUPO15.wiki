@@ -4,4 +4,8 @@
 * Caso de Prueba 2: Eliminar un requerimiento existente.
 
 
-**Endpoint 2: 
+**Endpoint 2: IA resúmen de texto**
+
+*Caso de prueba 3: Texto con carácteres especiales
+
+*Caso de prueba 4: Texto largo
