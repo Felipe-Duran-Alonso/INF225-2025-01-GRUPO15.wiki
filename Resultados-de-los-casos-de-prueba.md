@@ -21,6 +21,9 @@ Pasos ejecutados:
 
 Resultado del test: El test confirma que el requerimiento fue eliminado exitosamente. La redirección se realizó correctamente y la consulta a la base de datos indica que el requerimiento ya no está presente. Esto valida que el sistema maneja correctamente la eliminación de requerimientos.
 
+![test_modificar_requerimiento_resultadoH3](https://github.com/user-attachments/assets/54ed483e-a96b-4d1a-8ad9-22885edc4a6f)
+> _Notar que también se introdujo dentro de la carpeta myapp/test/_
+
 **Endpoint 2: IA resumen de texto**
 
 * Caso de prueba 3 - Texto con caracteres especiales:
@@ -48,4 +51,6 @@ Pasos ejecutados:
 
 Resultado del test: El test demuestra que al enviar un texto largo, el sistema no presenta fallos de ejecución (la vista responde con estado 200), pero la IA devuelve un mensaje de error. Esto indica que actualmente el sistema no es capaz de procesar correctamente textos largos para generar un resumen, lo cual representa una limitación funcional que debe ser abordada.
 
-Las imágenes de los resultados están dentro de la carpeta "tests" del código del hito entregado.
+![test_IA_resultadoH3](https://github.com/user-attachments/assets/02e7635c-60a8-4412-a56e-e0f3db4772f1)
+> _Notar que también se introdujo dentro de la carpeta myapp/test/_
+
