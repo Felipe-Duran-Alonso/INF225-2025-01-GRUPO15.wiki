@@ -55,3 +55,10 @@ Resultado del test: El test demuestra que al enviar un texto largo, el sistema n
 ![test_IA_resultadoH3](https://github.com/user-attachments/assets/02e7635c-60a8-4412-a56e-e0f3db4772f1)
 > _Notar que se introdujo dentro de la carpeta myapp/test/_
 
+Los comandos para ejecutar los test son: 
+
+->python manage.py test myapp.tests (Ejecuta todos los tests)
+
+->python manage.py test myapp.tests.nombreArchivo (Ejecuta los tests de solo un endpoint, es decir, los dos tests correspondientes a un endpoint)
+
+nombreArchivo es el nombre del archivo .py de los test (test_modificar_requerimiento o test_IA)
