@@ -31,7 +31,7 @@
 5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
 
 * ### Hito 3:
-   > _Aparte de los artefactos listados, se agrego la componente "Registro de trabajo", la cual se ira poblando en las siguientes entregas. En cuanto a lo mismo se documento en las HU de [edición de requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) e [integración de fuentes](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1), mediante un comentario._ 
+   > _Aparte de los artefactos listados, se agrego la componente ["Registro de trabajo"](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Registro-de-trabajo), la cual se ira poblando en las siguientes entregas. En cuanto a lo mismo se documento en las HU de [edición de requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) e [integración de fuentes](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1), mediante un comentario._ 
 1. [Casos de Prueba](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Casos-de-prueba)
 2. [Resultados.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Resultados-de-los-casos-de-prueba)
 3. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
