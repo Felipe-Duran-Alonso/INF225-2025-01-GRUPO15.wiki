@@ -1,3 +1,7 @@
+> Se realiza una tabla por entrega, con el fin de facilitar la lectura.
+
+### Tercera entrega
+
 | Hito | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 |------|--------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Hito 3 | Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
