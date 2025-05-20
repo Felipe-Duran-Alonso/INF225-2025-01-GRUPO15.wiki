@@ -1,1 +1,7 @@
-f
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |  
+| ------------- | ------------- |
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |
+|    Hito    |    Nombre grupo    |    Fecha de registro     |    HU    |    Nombre tarea     |    Ambito tarea    |    Descripción de trabajo realizado     |    Horas/Persona    |    Plan de acción     |
