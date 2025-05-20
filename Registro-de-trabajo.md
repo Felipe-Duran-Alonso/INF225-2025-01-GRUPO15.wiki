@@ -1,4 +1,4 @@
-| Hito | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Horas/Persona |
+| Hito | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 |------|--------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Hito 3 | Grupo 15 | 1/05/2025 | Integrar nuevas fuentes confiables | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
 | Hito 3 | Grupo 15 | 4/05/2025 | Editar requerimientos e Integrar nuevas fuentes confiables | Definición endpoints | Análisis | El equipo se reunió para debatir y seleccionar 2 endpoints del sistema que se encuentren operativos . | 30 min |
