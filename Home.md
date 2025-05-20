@@ -1,8 +1,9 @@
 # Welcome to the Grupo 15 wiki!
-# [Registro de trabajo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Registro-de-trabajo)
+## [Registro de trabajo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Registro-de-trabajo)
 > **Importante:** Este registro corresponde únicamente a los trabajos realizados a partir del Hito 3.  
 > Las actividades de los hitos anteriores no están documentadas aquí.
 
+## **Artefactos**
 > Los elementos trabajados, según entrega, son los siguientes:
 * ### Hito 1:
 1. [SEMAT.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/SEMAT)
