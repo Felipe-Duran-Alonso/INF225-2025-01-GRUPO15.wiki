@@ -15,7 +15,9 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
   </tr>
   <tr>
     <td>Fiabilidad</td>
-    <td>Acceso a información confiable generada a partir del sistema.</td>
+    <td>Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).</td>
+    <td>1. Implementar marcas para inhabilitar dicha información generada por el sistema.
+    <br>2. Agregar un control humano (revisión), el cual concluya en el uso o desuso de la información.</td>
   </tr>
   <tr>
     <td>Usabilidad</td>
