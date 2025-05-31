@@ -2,12 +2,16 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
 
 <table>
   <tr>
-    <th>Atributo de calidad</th>
-    <th>Concern</th>
+    <th>Atributo de calidad.</th>
+    <th>Concern.</th>
+    <th>Decisión de Arquitectura.</th>
   </tr>
   <tr>
     <td>Rendimiento</td>
     <td>Reducción del tiempo de generación de los contenidos.</td>
+    <td>1. Uso de algoritmos eficientes de Scrapeo de fuentes.
+    <br>2. Emplear modelos de IA rápidos en cuanto a la generación.
+    <br>3. Algoritmos de selección de información para tomar o no resúmenes de fuentes.</td>
   </tr>
   <tr>
     <td>Fiabilidad</td>
@@ -18,3 +22,11 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
     <td>Facilidad de acceso y gestión de contenidos (Boletines).</td>
   </tr>
 </table>
+
+En base a esto, se detallan los mencionados: 
+
+**Reducción del tiempo de generación de los contenidos.**
+
+**Acceso a información confiable generada a partir del sistema.**
+
+**Facilidad de acceso y gestión de contenidos (Boletines).**
