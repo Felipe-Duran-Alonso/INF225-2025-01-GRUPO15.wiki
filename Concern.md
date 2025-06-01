@@ -63,7 +63,8 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
 </table>
 
 Según lo visto anteriormente, se tendrían que agregar al diseño:
-**Uso de algoritmos eficientes de Scrapeo de fuentes: **
+
+**Uso de algoritmos eficientes de Scrapeo de fuentes:**
 
 **Algoritmos de selección de información para tomar o no resúmenes de fuentes:**
 
