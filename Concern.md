@@ -34,3 +34,12 @@ En base a esto, se detallan los mencionados:
 **Acceso a información confiable generada a partir del sistema.**
 
 **Facilidad de acceso y gestión de contenidos (Boletines).**
+
+
+Finalmente, comparando con el diseño ya implementado en el desarrollo, se persive lo siguiente
+
+<table>
+<tr>
+  <td>
+</tr>
+</table>
