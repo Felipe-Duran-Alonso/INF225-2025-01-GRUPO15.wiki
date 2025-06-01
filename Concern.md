@@ -36,7 +36,7 @@ En base a esto, se detallan los mencionados:
 **Facilidad de acceso y gestión de contenidos (Boletines).**
 
 
-Finalmente, comparando con el diseño ya implementado en el desarrollo, se percibe lo siguiente
+Finalmente, comparando con el diseño ya implementado en el desarrollo, se percibe lo siguiente:
 
 <table>
 <tr>
