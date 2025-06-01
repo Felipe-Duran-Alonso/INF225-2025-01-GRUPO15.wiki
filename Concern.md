@@ -40,9 +40,9 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
 
 <table>
 <tr>
-  <td>Concern</td>
-  <td>Decisión</td>
-  <td>Estado</td>
+  <th>Concern</th>
+  <th>Decisión</th>
+  <th>Estado</th>
 </tr>
 <tr>
   <td rowspan="4">Reducción del tiempo de generación de los contenidos.</td>
