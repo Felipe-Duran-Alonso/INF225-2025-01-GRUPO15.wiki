@@ -44,8 +44,20 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
   <td>Decisión</td>
   <td>Estado</td>
 </tr>
-  <td>Reducción del tiempo de generación de los contenidos.</td>
-  <td rowspan="2">Uso de algoritmos eficientes de Scrapeo de fuentes. </td>
-  <td rowspan="2">Emplear modelos de IA rápidos en cuanto a la generación. </td>
-  <td rowspan="2">Algoritmos de selección de información para tomar o no resúmenes de fuentes. </td>
+<tr>
+  <td rowspan="4">Reducción del tiempo de generación de los contenidos.</td>
+  <tr><td>Uso de algoritmos eficientes de Scrapeo de fuentes. </td><td>No implementado.</td></tr>
+  <tr><td>Emplear modelos de IA rápidos en cuanto a la generación. </td><td>Implementado.</td></tr>
+  <tr><td>Algoritmos de selección de información para tomar o no resúmenes de fuentes.</td><td>No implementado.</td></tr>
+</tr>
+<tr>
+  <td rowspan="3">Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).</td>
+  <tr><td>Implementar marcas para inhabilitar dicha información generada por el sistema.</td><td>Implementado.</td></tr>
+  <tr><td>Agregar un control humano (revisión), el cual concluya en el uso o desuso de la información. </td><td>No implementado.</td></tr>
+</tr>
+<tr>
+  <td rowspan="3">Facilidad de acceso y gestión de contenidos (Boletines).</td>
+  <tr><td>Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).</td><td>No implementado.</td></tr>
+  <tr><td>Agregar funciones de gestión de contenidos, basado en los roles implementados.</td><td>Implementado parcialmente.</td></tr>
+</tr>
 </table>
