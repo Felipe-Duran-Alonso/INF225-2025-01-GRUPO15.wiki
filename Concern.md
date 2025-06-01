@@ -36,10 +36,16 @@ En base a esto, se detallan los mencionados:
 **Facilidad de acceso y gestión de contenidos (Boletines).**
 
 
-Finalmente, comparando con el diseño ya implementado en el desarrollo, se persive lo siguiente
+Finalmente, comparando con el diseño ya implementado en el desarrollo, se percibe lo siguiente
 
 <table>
 <tr>
-  <td>
+  <td>Concern</td>
+  <td>Decisión</td>
+  <td>Estado</td>
 </tr>
+  <td>Reducción del tiempo de generación de los contenidos.</td>
+  <td rowspan="2">Uso de algoritmos eficientes de Scrapeo de fuentes. </td>
+  <td rowspan="2">Emplear modelos de IA rápidos en cuanto a la generación. </td>
+  <td rowspan="2">Algoritmos de selección de información para tomar o no resúmenes de fuentes. </td>
 </table>
