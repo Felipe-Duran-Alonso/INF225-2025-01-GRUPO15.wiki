@@ -18,10 +18,12 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
     <td>Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).</td>
     <td>1. Implementar marcas para inhabilitar dicha información generada por el sistema.
     <br>2. Agregar un control humano (revisión), el cual concluya en el uso o desuso de la información.</td>
-  </tr>
+</tr>
   <tr>
     <td>Usabilidad</td>
     <td>Facilidad de acceso y gestión de contenidos (Boletines).</td>
+    <td>1. Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).
+    <br>2. Agregar funciones de gestión de contenidos, basado en los roles implementados.</td>
   </tr>
 </table>
 
