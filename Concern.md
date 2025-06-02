@@ -22,8 +22,8 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
   <tr>
     <td>Usabilidad</td>
     <td>Facilidad de acceso y gestión de contenidos (Boletines).</td>
-    <td>1. Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).
-    <br>2. Agregar funciones de gestión de contenidos, basado en los roles implementados.</td>
+    <td>1. Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).<b><i> Intervenir a través de los roles dentro del sistema.</b></i>
+    <br>2. Agregar funciones de gestión de contenidos, basado en los roles implementados. <b><i>Agregar una tabla con funcionalidades que permitan ser modificadas.</b></i></td>
   </tr>
 </table>
 
