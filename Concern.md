@@ -69,7 +69,7 @@ Según lo expuesto, se detallan las implicancias de la implementación de cada c
 1. **Reducción del tiempo de generación de los contenidos.**
    * **Uso de algoritmos eficientes de Scrapeo de fuentes:** De momento, al no verse implementado el algoritmo no se ve afectado, por lo mismo a la hora de realizarlo se debería realizar un proceso paralelo, para no interferir con la ejecución del sistema, el cual se encuentre implementado pensando en paralelización. Por ejemplo, seleccionar las fuentes a scrapear y generar una hebra asociada a cada una. 
    * **Emplear modelos de IA rápidos en cuanto a la generación:** Como se vio reflejado en la entrega anterior (Hito 3), ya nos decantamos por dicha librería lo cual facilitaría la adaptabilidad a dicho requerimiento. Lo único que se vería alterado es que se debería pasar la ejecución a la GPU, ya que de momento se asocio la tarea a la CPU.
-   * 
+   *  **Algoritmos de selección de información para tomar o no resúmenes de fuentes:** Se deberá desarrollar un algoritmo el cual permita generar etiquetas asociadas al resumen generado. Una vez se almacene dicho resumen en la base de datos contará con sus etiquetas respectivas en otro atributo, lo cual permitirá a la hora de seleccionar una fuente revisar las etiquetas antes que el resumen completo. De otra forma seria que a la hora de aprobar o no un resumen la persona encargada de aprobarlo sea quien le asocie las etiquetas respectivas, ya sea una ya establecida o una personalizada. 
 2. **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).**
    * 
    * 
