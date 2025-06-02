@@ -27,6 +27,8 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
   </tr>
 </table>
 
+> _Notar que se indica en negrita la implementación como tal asociada la decisión de arquitectura._
+
 En base a esto, se detallan los mencionados: 
 
 **Reducción del tiempo de generación de los contenidos.**
