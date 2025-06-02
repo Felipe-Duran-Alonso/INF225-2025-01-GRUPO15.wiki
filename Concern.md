@@ -69,6 +69,4 @@ Según lo visto anteriormente, se tendrían que agregar al diseño:
 **Algoritmos de selección de información para tomar o no resúmenes de fuentes:**
 
 **Agregar un control humano (revisión), el cual concluya en el uso o desuso de la información:**
-
-**Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil):**
  
