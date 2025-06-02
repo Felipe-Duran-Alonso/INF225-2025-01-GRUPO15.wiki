@@ -71,7 +71,7 @@ Según lo expuesto, se detallan las implicancias de la implementación de cada c
    * **Emplear modelos de IA rápidos en cuanto a la generación:** Como se vio reflejado en la entrega anterior (Hito 3), ya nos decantamos por dicha librería lo cual facilitaría la adaptabilidad a dicho requerimiento. Lo único que se vería alterado es que se debería pasar la ejecución a la GPU, ya que de momento se asocio la tarea a la CPU.
    *  **Algoritmos de selección de información para tomar o no resúmenes de fuentes:** Se deberá desarrollar un algoritmo el cual permita generar etiquetas asociadas al resumen generado. Una vez se almacene dicho resumen en la base de datos contará con sus etiquetas respectivas en otro atributo, lo cual permitirá a la hora de seleccionar una fuente revisar las etiquetas antes que el resumen completo. De otra forma seria que a la hora de aprobar o no un resumen la persona encargada de aprobarlo sea quien le asocie las etiquetas respectivas, ya sea una ya establecida o una personalizada. 
 2. **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).**
-   * 
+   * **Implementar marcas para inhabilitar dicha información generada por el sistema:** A nivel de base de datos, en el caso de la tabla ya implementada para boletines, como para el diseño de la tabla para resúmenes, ya se conto con un atributo el cual refiere a la inhabilitación o habilitación de la información. Siendo su valor inicial el de inhabilitación del contenido, lo cual fuerza a la aprobación por parte de un integrante autorizado de FIA. 
    * 
 3. **Facilidad de acceso y gestión de contenidos (Boletines).**
    * 
