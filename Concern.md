@@ -64,11 +64,4 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
 </tr>
 </table>
 
-Según lo visto anteriormente, se tendrían que agregar al diseño:
-
-**Uso de algoritmos eficientes de Scrapeo de fuentes:**
-
-**Algoritmos de selección de información para tomar o no resúmenes de fuentes:**
-
-**Agregar un control humano (revisión), el cual concluya en el uso o desuso de la información:**
  
