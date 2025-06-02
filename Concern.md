@@ -57,7 +57,7 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
 </tr>
 <tr>
   <td rowspan="3">Facilidad de acceso y gestión de contenidos (Boletines).</td>
-  <tr><td>Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).</td><td>No implementado.</td></tr>
+  <tr><td>Implementación de mas facilidades para acceso al usuario externo (interfaces con acceso limitado, lo hace mas ágil).</td><td>Implementado.</td></tr>
   <tr><td>Agregar funciones de gestión de contenidos, basado en los roles implementados.</td><td>Implementado parcialmente.</td></tr>
 </tr>
 </table>
