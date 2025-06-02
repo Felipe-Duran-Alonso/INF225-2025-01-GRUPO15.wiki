@@ -64,4 +64,16 @@ Finalmente, comparando con el diseño ya implementado en el desarrollo, se perci
 </tr>
 </table>
 
+Según lo expuesto, se detallan las implicancias de la implementación de cada concern:
+
+1. Reducción del tiempo de generación de los contenidos.
+   * 
+   * 
+   * 
+2. Acceso a información confiable generada a partir del sistema (Resúmenes y boletines).
+   * 
+   * 
+3. Facilidad de acceso y gestión de contenidos (Boletines).
+   * 
+   * 
  
