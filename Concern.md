@@ -9,7 +9,7 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
   <tr>
     <td>Rendimiento</td>
     <td>Reducción del tiempo de generación de los contenidos.</td>
-    <td>1. Uso de algoritmos eficientes de Scrapeo de fuentes. 
+    <td>1. Uso de algoritmos eficientes de Scrapeo de fuentes. Usar paralelización.
     <br>2. Emplear modelos de IA rápidos en cuanto a la generación. Aprovechar el uso de GPU (en este caso, gpt4all permite elegir el dispositivo de hardware).
     <br>3. Algoritmos de selección de información para tomar o no resúmenes de fuentes.</td>
   </tr>
