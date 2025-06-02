@@ -9,9 +9,9 @@ Se identificaron 3 puntos principales, en base a lo mencionado por el cliente a 
   <tr>
     <td>Rendimiento</td>
     <td>Reducción del tiempo de generación de los contenidos.</td>
-    <td>1. Uso de algoritmos eficientes de Scrapeo de fuentes. Usar paralelización.
-    <br>2. Emplear modelos de IA rápidos en cuanto a la generación. Aprovechar el uso de GPU (en este caso, gpt4all permite elegir el dispositivo de hardware).
-    <br>3. Algoritmos de selección de información para tomar o no resúmenes de fuentes.</td>
+    <td>1. Uso de algoritmos eficientes de Scrapeo de fuentes. <b><i>Usar paralelización.</i></b>
+    <br>2. Emplear modelos de IA rápidos en cuanto a la generación. <b><i>Aprovechar el uso de GPU (en este caso, gpt4all permite elegir el dispositivo de hardware).</b></i>
+    <br>3. Algoritmos de selección de información para tomar o no resúmenes de fuentes. <b><i>Usar etiquetados en los resúmenes e implementar la iteración y selección de estas.</b></i></td>
   </tr>
   <tr>
     <td>Fiabilidad</td>
