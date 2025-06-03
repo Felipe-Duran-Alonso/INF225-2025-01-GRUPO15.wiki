@@ -1,7 +1,4 @@
 A raíz de los consern identificados anteriormente, logramos identificar los trade-off asociados. En otras palabras, las degradaciones de un atributo a raíz del mejoramiento de una parte del sistema.
-
-A raíz de los *concerns* identificados anteriormente, fue posible determinar los **trade-offs arquitectónicos** asociados. Es decir, los compromisos que se generan al mejorar ciertos aspectos del sistema a costa de degradar otros atributos de calidad.
-
 ---
 ###  Concern: **Reducción del tiempo de generación de los contenidos**
 
