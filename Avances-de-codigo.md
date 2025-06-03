@@ -78,3 +78,21 @@ Debido a que se agregaron funciones relacionadas a IA, las dependencias cambiaro
 
 
 En cuanto a la ejecución del programa, se sigue con las mismas instrucciones mencionadas en la entrega anterior.
+
+### Cuarta entrega:   
+
+La ejecución del programa cambio a lo siguiente: 
+
+       python -m venv venv
+
+       venv\Scripts\activate 
+
+> _Solo en caso de usar entornos virtuales. En caso de usar un sistema distinto a Windows traducir dichas instrucciones._
+
+       pip install -r requirements.txt
+
+       huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
+
+> _Luego de ejecutar esta instalación se recomienda el reinicio del equipo para evitar incompatibilidades con el paquete de la IA._
+
+Como se menciono anteriormente, si bien las rutas se configuraron de forma estandarizada, en caso de no reconocerla se recomienda lo siguiente: configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_.
