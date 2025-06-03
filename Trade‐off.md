@@ -7,6 +7,24 @@ A raíz de los *concerns* identificados anteriormente, fue posible determinar lo
 
 ####  Trade-offs identificados:
 
+- **Rendimiento vs. Complejidad (Modificabilidad)**  
+  Incorporar paralelización, selección dinámica y uso avanzado de hardware introduce una mayor complejidad en el código y arquitectura del sistema, lo que dificulta su mantenimiento y evolución futura.
+
+- **Rendimiento vs. Portabilidad**  
+  Optimizar para un hardware específico (por ejemplo, GPU) puede hacer que el sistema sea difícil de portar o desplegar en otros entornos con capacidades limitadas.
+
+- **Rendimiento vs. Fiabilidad**  
+  Procesos muy rápidos o altamente paralelizados pueden aumentar el riesgo de errores (por ejemplo, resúmenes mal generados, datos incompletos, condiciones de carrera), afectando la confianza en la información resultante.
+
+- **Rendimiento vs. Transparencia / Trazabilidad**  
+  Cuando se prioriza velocidad, a menudo se omiten pasos de trazabilidad (logs detallados, auditoría del proceso), lo que dificulta depurar o validar el proceso si algo falla.
+
+- **Rendimiento vs. Consumo de recursos**  
+  El uso de IA acelerada por GPU y scraping intensivo puede requerir muchos recursos computacionales, lo cual puede escalar mal en ambientes con restricciones (por costo, energía o infraestructura compartida).
+
+- **Rendimiento vs. Seguridad**  
+  Scrapeo rápido y masivo desde fuentes externas puede desencadenar bloqueos, bans o incluso vulnerabilidades si no se controlan bien las conexiones o las sanitizaciones de contenido.
+
 ###  Concern: **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines)**
 
 ####  Trade-offs identificados:
