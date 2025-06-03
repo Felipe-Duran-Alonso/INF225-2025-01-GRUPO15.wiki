@@ -1,1 +1,1 @@
-.
+A raíz de los consern identificados anteriormente, logramos identificar los trade-off asociados. En otras palabras, las degradaciones de un atributo a raíz del mejoramiento de una parte del sistema.
