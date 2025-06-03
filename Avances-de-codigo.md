@@ -85,6 +85,15 @@ A partir de lo mencionado en los [concerns](https://github.com/Felipe-Duran-Alon
 
 El otro concern que modifico nuestro diseño fue el relacionado a la generación de resúmenes y etiquetado de los mismos, el cual afecta de forma directa a [HU de manejo de fuente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1), de momento se aplicaron los estados a nivel de base de datos, así como también la generación de nuevas etiquetas y recomendación ya existentes (con el fin de reducir la redundancia). Esto nos permite, a futuro, mejorar tanto en fiabilidad como rendimiento ya que permite tanto el control de contenidos utilizables por parte de los integrantes de FIA, así como también mejorar el rendimiento puesto que el algoritmo de iteración sobre fuentes se centrara en el análisis de etiquetas por sobre el texto completo. Se priorizo desarrollar sobre esta HU ya que creemos que tiene un impacto directo sobre el sistema final, incrementando la satisfacción sobre el mismo al ser netamente algo funcional.
 
+De forma practica se paso a lo siguiente:
+1. Se ingresa el link de la fuente.
+2. Se accede a la pantalla de generación de resúmenes. En esta se selecciona la fuente deseada y se adjunta el texto por resumir.
+   > _De momento quedo de forma manual, se espera a futuro que el sistema sea capaz de scrapear dicho texto._
+3. Se muestra por pantalla el resumen generado y se asocia el resumen a la fuente.
+4. Una vez realizado esto se debe acceder a la pantalla de aprobación de resúmenes (control agregado para fiabilidad). En este punto se deben agregar las etiquetas que se quieran asociar al resumen, a su vez que realizar la habilitación del mismo (Se pueden asociar etiquetas pre establecidas o crear nuevas).
+5. Ya con estas etiquetas se buscara implementar la iteración para seleccionar la fuente del boletín, así como también utilizarlas para facilitar la búsqueda en el sistema. 
+
+
 La ejecución del programa cambio a lo siguiente: 
 
        python -m venv venv
