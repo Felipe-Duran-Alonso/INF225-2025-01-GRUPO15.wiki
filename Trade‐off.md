@@ -11,6 +11,24 @@ A raíz de los *concerns* identificados anteriormente, fue posible determinar lo
 
 ####  Trade-offs identificados:
 
+- **Fiabilidad vs. Disponibilidad**  
+  La necesidad de validación humana introduce una espera antes de que la información esté disponible, lo cual puede afectar la inmediatez del acceso a los contenidos.
+
+- **Fiabilidad vs. Rendimiento**  
+  Añadir flujos de revisión y control puede ralentizar el ciclo de procesamiento general del sistema (más pasos, más lógica de control), lo que incrementa la latencia del sistema en escenarios de alta carga.
+
+- **Fiabilidad vs. Escalabilidad**  
+  El control humano no escala bien: a mayor cantidad de resúmenes generados, mayor carga sobre los validadores humanos. Esto puede requerir automatización parcial o cambios en la estrategia.
+
+- **Fiabilidad vs. Usabilidad**  
+  La intervención humana agrega pasos al flujo de trabajo. Si la interfaz no está bien diseñada, puede volverse engorrosa para el usuario encargado de revisar y decidir.
+
+- **Fiabilidad vs. Modificabilidad**  
+  Introducir lógicas de validación, marcas de estado y roles de revisión implica nuevas reglas de negocio que aumentan la complejidad del sistema. Esto puede dificultar futuras modificaciones o cambios en la lógica de publicación.
+
+- **Fiabilidad vs. Deployabilidad**  
+  Cambios frecuentes en la lógica de control (por ejemplo, nuevas reglas de validación) pueden requerir ajustes frecuentes en despliegues, pruebas o configuraciones, haciendo más lenta la entrega continua.
+
 ###  Concern: **Facilitar el acceso y la gestión de contenidos (Boletines)**
 
 ####  Trade-offs identificados:
