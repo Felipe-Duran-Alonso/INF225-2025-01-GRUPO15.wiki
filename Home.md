@@ -37,5 +37,5 @@
 3. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
 
 * ### Hito 4:
-   > _Se modifico la forma de utilización de control de versiones. Por lo mismo desde ahora el proyecto se ira actualizando en el branch [master](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15). A su vez [main](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/tree/main) quedara a modo de respaldo del trabajo realizado con anterioridad._
+   > _Se modifico la forma de utilización de control de versiones. Por lo mismo desde ahora el proyecto se ira actualizando en el branch [master](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15). A su vez [main](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/tree/main) quedara a modo de respaldo del trabajo realizado con anterioridad. A su vez también se incorporo un requirements.txt para la instalación de dependencias. _
 1. [Concern](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Concern)
