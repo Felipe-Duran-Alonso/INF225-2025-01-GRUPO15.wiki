@@ -3,11 +3,11 @@ A raíz de los consern identificados anteriormente, logramos identificar los tra
 A raíz de los *concerns* identificados anteriormente, fue posible determinar los **trade-offs arquitectónicos** asociados. Es decir, los compromisos que se generan al mejorar ciertos aspectos del sistema a costa de degradar otros atributos de calidad.
 
 ---
-###  Concern: **Facilitar el acceso y la gestión de contenidos (Boletines)**
+###  Concern: **Reducción del tiempo de generación de los contenidos**
 
 ** Objetivo:** Mejorar la experiencia de usuarios externos simplificando la interfaz de acceso a contenidos como boletines, noticias o artículos.
 
-###  Concern: **Facilitar el acceso y la gestión de contenidos (Boletines)**
+###  Concern: **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines)**
 
 ** Objetivo:** Mejorar la experiencia de usuarios externos simplificando la interfaz de acceso a contenidos como boletines, noticias o artículos.
 
