@@ -81,6 +81,8 @@ En cuanto a la ejecución del programa, se sigue con las mismas instrucciones me
 
 ### Cuarta entrega:   
 
+A partir de lo mencionado en los [concerns](), se modifico la interfaz de la pagina mejorando así la navegación en la misma. Para lograr esto se generaron sub menús que permiten la agrupación y orden de las pantallas según temática.
+
 La ejecución del programa cambio a lo siguiente: 
 
        python -m venv venv
