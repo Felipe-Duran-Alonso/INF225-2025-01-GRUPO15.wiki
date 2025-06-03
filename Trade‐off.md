@@ -1,5 +1,5 @@
 A raíz de los consern identificados anteriormente, logramos identificar los trade-off asociados. En otras palabras, las degradaciones de un atributo a raíz del mejoramiento de una parte del sistema.
----
+
 ###  Concern: **Reducción del tiempo de generación de los contenidos**
 
 ####  Trade-offs identificados:
