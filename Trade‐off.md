@@ -5,13 +5,9 @@ A raíz de los *concerns* identificados anteriormente, fue posible determinar lo
 ---
 ###  Concern: **Reducción del tiempo de generación de los contenidos**
 
-** Objetivo:** Mejorar la experiencia de usuarios externos simplificando la interfaz de acceso a contenidos como boletines, noticias o artículos.
-
 ####  Trade-offs identificados:
 
 ###  Concern: **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines)**
-
-** Objetivo:** Mejorar la experiencia de usuarios externos simplificando la interfaz de acceso a contenidos como boletines, noticias o artículos.
 
 ####  Trade-offs identificados:
 
