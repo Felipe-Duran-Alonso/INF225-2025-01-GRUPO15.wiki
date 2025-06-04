@@ -22,7 +22,7 @@
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Grupo 15 | 31/05/2025 | --- | Detección de conserns | Análisis | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 2 horas |
 | Grupo 15 | 31/05/2025 | --- | confección de conserns | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-| Grupo 15 | 3/06/2025 | --- | corrección en modo operar respecto al control de versiones | Desarrollo | Se corrigió la manera de operar y revisar entre las distintas versiones del proyecto. | 2 horas |
+| Grupo 15 | 3/06/2025 | --- | corrección en modo operar respecto al control de versiones | Desarrollo | Se corrigió la manera de operar y revisar entre las distintas versiones del proyecto. | 1 hora |
 | Grupo 15 | 3/06/2025 | --- | análisis de implicancias en el diseño actual respecto a las decisiones de los concerns | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 4 horas |
 | Grupo 15 | 3/06/2025 | --- | redacción y solución de algunas incompatibilidades encontradas en el diseño. | Desarrollo | El equipo desarrolló un análisis de las  incompatibilidades encontradas en el diseño, documentándolo en el avance de código.  | 4 horas |
 | Grupo 15 | 3/06/2025 | --- | diseño de decisiones de arquitectura | Diseño | El equipo abordó el diseño de las decisiones relacionadas con la HU trabajadas. | 2 horas |
