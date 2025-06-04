@@ -21,7 +21,7 @@
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Grupo 15 | 31/05/2025 | --- | Detección de conserns | Análisis | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 3 días |
-| Grupo 15 | 1/05/2025 | --- | confección de conserns | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 3 días |
+| Grupo 15 | 31/05/2025 | --- | confección de conserns | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 3 días |
 | Grupo 15 | 3/06/2025 | --- | corrección en modo operar respecto al control de versiones | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 2 horas |
 | Grupo 15 | 3/06/2025 | --- | análisis de implicancias en el diseño actual respecto a las decisiones de los concerns | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
 | Grupo 15 | 3/06/2025 | --- | redacción y solución de algunas incompatibilidades encontradas en el diseño. | Desarrollo | El equipo desarrolló un análisis de las  incompatibilidades encontradas en el diseño, documentándolo en el avance de código.  | 3 días |
