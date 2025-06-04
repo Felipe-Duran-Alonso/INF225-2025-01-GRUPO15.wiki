@@ -20,6 +20,12 @@
 ### Cuarta entrega
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
+| Grupo 15 | 31/05/2025 | --- | Detección de conserns | Desarrollo | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 3 días |
+| Grupo 15 | 1/05/2025 | --- | Desarrollo IA | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 3 días |
+| Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
+| Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
+| Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
+| Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
 | Grupo 15 | 1/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo IA | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 3 días |
 
 -deteccion de conserns, 
