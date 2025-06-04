@@ -33,10 +33,33 @@ En base a esto, se detallan los mencionados:
 
 **Reducción del tiempo de generación de los contenidos.**
 
+Explicación: 
+* El cliente expresó que actualmente al trabajar de forma manual el tiempo de demora en generar todo el contenido es alto. Por tanto, quiere disminuir ese tiempo mediante la automatización.  
+
+Impactos: 
+* Se encapsuló la lógica de generación de contenido por IA en un módulo separado, invocado desde vistas específicas de Django, lo que permite reutilizarla y mantener bajo acoplamiento.
+Para el scrap se seguiría la misma lógica, un módulo independiente que permita extraer fuentes de forma eficiente.
+Y por último, introducir lógica de decisión para usar resúmenes ya existentes si están disponibles, evitando generación innecesaria.
+
+
 **Acceso a información confiable generada a partir del sistema.**
+
+Explicación: 
+* FIA es una agencia del Ministerio de Agricultura , y el contenido que publica puede  ser usado como referencia por instituciones del estado, medios de comunicación o actores del sector agroalimentario. Por tanto, es fundamental que la información generada automáticamente por el sistema sea precisa, confiable y esté libre de errores. 
+
+Impacto: 
+* Se agrega una etapa de validación humana, donde un usuario con rol autorizado (por ejemplo, bibliotecóloga) se encarga de revisar si el contenido generado esta correcto o no. 
+Además, se agregaran etiquetas o marca de confiabilidad que estén asociadas a cada contenido generado por el sistema con el fin de clasificar si es de calidad o no. Permitiendo inhabilitar la publicación del mismo.
+
 
 **Facilidad de acceso y gestión de contenidos (Boletines).**
 
+Explicación: 
+* El sistema será usado por distintos tipos de usuarios, incluyendo personal interno de FIA y usuarios externos que solo necesitan acceder a ciertos contenidos. Para asegurar una experiencia fluida y evitar errores, se necesita que la interfaz sea clara, sencilla y adecuada al perfil de cada usuario. Implicando que los usuarios solo deban ver e interactuar con lo que les corresponda según su rol.
+	
+Impacto: 
+* Diseño de interfaces diferenciadas por tipo de usuario de tal forma de restringir el acceso a ciertas funciones según el rol. Por ejemplo, visualización del contenido para externos y gestión completa para usuarios internos.
+Además, se busca el implemento de una gestión basada en roles, integrando esta lógica en la estructura del sistema para condicionar el acceso a vistas, contenidos y funcionalidades.
 
 Finalmente, comparando con el diseño ya implementado en el desarrollo, se percibe lo siguiente:
 
