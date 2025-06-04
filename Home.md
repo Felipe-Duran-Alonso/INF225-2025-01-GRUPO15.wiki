@@ -27,17 +27,17 @@
    * [Modelo de dominio.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Modelo-de-dominio)
 2. [Proceso descrito por el cliente.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Proceso)
 3. [Historias de usuario.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Historias-de-usuario)
-4. [Planning poker](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Planning-Poker) 
-5. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
+4. [Planning poker.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Planning-Poker) 
+5. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#segunda-entrega)
 
 * ### Hito 3:
    > _Aparte de los artefactos listados, se agrego la componente ["Registro de trabajo"](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Registro-de-trabajo), la cual se ira poblando en las siguientes entregas. En cuanto a esto, se documento también en las HU de [edición de requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) e [integración de fuentes](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1), mediante un comentario._ 
-1. [Casos de Prueba](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Casos-de-prueba)
+1. [Casos de Prueba.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Casos-de-prueba)
 2. [Resultados.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Resultados-de-los-casos-de-prueba)
-3. [Avances de código](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
+3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#tercera-entrega)
 
 * ### Hito 4:
    > _Se modifico la forma de utilización de control de versiones. Por lo mismo desde ahora el proyecto se ira actualizando en el branch [master](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15). A su vez [main](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/tree/main) quedara a modo de respaldo del trabajo realizado con anterioridad. También se incorporo un requirements.txt para la instalación de dependencias._
-1. [Concern](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Concern)
-2. [Trade-off](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Trade%E2%80%90off)
+1. [Concern.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Concern)
+2. [Trade-off.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Trade%E2%80%90off)
 3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#cuarta-entrega)
