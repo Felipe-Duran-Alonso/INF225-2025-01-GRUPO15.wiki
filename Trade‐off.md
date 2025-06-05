@@ -4,61 +4,43 @@ A raíz de los concern identificados anteriormente, logramos identificar los tra
 
 ####  Trade-offs identificados:
 
-- **Rendimiento vs. Complejidad (Modificabilidad)**  
-  Incorporar paralelización, selección dinámica y uso avanzado de hardware introduce una mayor complejidad en el código y arquitectura del sistema, lo que dificulta su mantenimiento y evolución futura.
+- **Rendimiento (Performance) vs. Modificabilidad**  
+  Incorporar paralelización, scraping optimizado y uso avanzado de hardware (como GPU) aumenta la complejidad del sistema, dificultando su mantenimiento y evolución futura.
 
-- **Rendimiento vs. Portabilidad**  
-  Optimizar para un hardware específico (por ejemplo, GPU) puede hacer que el sistema sea difícil de portar o desplegar en otros entornos con capacidades limitadas.
+- **Rendimiento (Performance) vs. Fiabilidad**  
+  Procesos altamente paralelos o veloces pueden comprometer la calidad del contenido (errores en resúmenes, pérdida de datos, etc.).
 
-- **Rendimiento vs. Fiabilidad**  
-  Procesos muy rápidos o altamente paralelizados pueden aumentar el riesgo de errores (por ejemplo, resúmenes mal generados, datos incompletos, condiciones de carrera), afectando la confianza en la información resultante.
-
-- **Rendimiento vs. Transparencia / Trazabilidad**  
-  Cuando se prioriza velocidad, a menudo se omiten pasos de trazabilidad (logs detallados, auditoría del proceso), lo que dificulta depurar o validar el proceso si algo falla.
-
-- **Rendimiento vs. Consumo de recursos**  
-  El uso de IA acelerada por GPU y scraping intensivo puede requerir muchos recursos computacionales, lo cual puede escalar mal en ambientes con restricciones (por costo, energía o infraestructura compartida).
-
-- **Rendimiento vs. Seguridad**  
-  Scrapeo rápido y masivo desde fuentes externas puede desencadenar bloqueos, bans o incluso vulnerabilidades si no se controlan bien las conexiones o las sanitizaciones de contenido.
+- **Rendimiento (Performance) vs. Seguridad**  
+  Scraping masivo y rápido sin suficiente sanitización o control puede generar vulnerabilidades o provocar bloqueos por parte de sitios externos.
 
 ###  Concern: **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines)**
 
 ####  Trade-offs identificados:
 
-- **Fiabilidad vs. Disponibilidad**  
-  La necesidad de validación humana introduce una espera antes de que la información esté disponible, lo cual puede afectar la inmediatez del acceso a los contenidos.
+- **Fiabilidad vs. Disponibilidad** *(disponibilidad está en el top 10 como atributo de calidad)*  
+  Requiere una validación previa que retrasa la publicación, afectando el acceso inmediato al contenido.
 
-- **Fiabilidad vs. Rendimiento**  
-  Añadir flujos de revisión y control puede ralentizar el ciclo de procesamiento general del sistema (más pasos, más lógica de control), lo que incrementa la latencia del sistema en escenarios de alta carga.
-
-- **Fiabilidad vs. Escalabilidad**  
-  El control humano no escala bien: a mayor cantidad de resúmenes generados, mayor carga sobre los validadores humanos. Esto puede requerir automatización parcial o cambios en la estrategia.
-
-- **Fiabilidad vs. Usabilidad**  
-  La intervención humana agrega pasos al flujo de trabajo. Si la interfaz no está bien diseñada, puede volverse engorrosa para el usuario encargado de revisar y decidir.
-
-- **Fiabilidad vs. Modificabilidad**  
-  Introducir lógicas de validación, marcas de estado y roles de revisión implica nuevas reglas de negocio que aumentan la complejidad del sistema. Esto puede dificultar futuras modificaciones o cambios en la lógica de publicación.
+- **Fiabilidad vs. Rendimiento (Performance)**  
+  Agregar revisiones humanas y lógica de control incrementa la latencia del sistema, especialmente en escenarios con mucho contenido.
 
 - **Fiabilidad vs. Deployabilidad**  
-  Cambios frecuentes en la lógica de control (por ejemplo, nuevas reglas de validación) pueden requerir ajustes frecuentes en despliegues, pruebas o configuraciones, haciendo más lenta la entrega continua.
+  La necesidad de versionado y control de marcas para gestionar el estado de los contenidos introduce complejidad en los ciclos de despliegue y pruebas.
+
+- **Fiabilidad vs. Modificabilidad**  
+  Las reglas de revisión y validación, si están fuertemente acopladas, pueden dificultar futuras modificaciones del sistema.
 
 ###  Concern: **Facilitar el acceso y la gestión de contenidos (Boletines)**
 
 ####  Trade-offs identificados:
 
 - **Usabilidad vs. Modificabilidad**  
-  Interfaces simples tienden a ocultar lógicas internas complejas, lo que puede dificultar el mantenimiento o la extensión del sistema. Además, si se diseñan de forma muy rígida, se limita la posibilidad de reutilización o adaptación futura.
+  Interfaces simples pueden ser difíciles de extender o mantener si están diseñadas de forma rígida o con poca modularidad.
 
 - **Usabilidad vs. Seguridad**  
-  Al facilitar el acceso y reducir la complejidad de la interfaz, también se podría exponer el sistema a nuevos vectores de ataque. Si los mecanismos de autenticación y control de acceso no están bien implementados, aumenta el riesgo de exposición de información sensible.
-
-- **Usabilidad vs. Rendimiento (Performance)**  
-  La simplificación para el usuario puede trasladar carga al backend, por ejemplo, en filtrado automático o personalización de contenidos, lo cual podría introducir latencia o aumentar el consumo de recursos en el servidor.
-
-- **Usabilidad vs. Interoperabilidad**  
-  Interfaces pensadas solo para usuarios finales podrían entrar en conflicto con requerimientos de integración con otros sistemas. Esto se da, por ejemplo, si se opta por formatos simplificados que no cumplen con estándares de interoperabilidad.
+  Interfaces muy accesibles, sin suficiente control de acceso o autenticación, pueden abrir puertas a fallos de seguridad o fuga de datos.
 
 - **Usabilidad vs. Deployabilidad**  
-  Cuanto más personalizada o compleja sea la interfaz en términos de experiencia de usuario, más difícil puede ser automatizar pruebas, mantener consistencia entre entornos y reducir el tiempo de despliegue.
+  Una experiencia de usuario personalizada o compleja puede dificultar la automatización de pruebas, aumentar los errores en despliegues y alargar el ciclo de desarrollo.
+
+- **Usabilidad vs. Interoperabilidad**  
+  Interfaces pensadas solo para humanos pueden dificultar la integración con otros sistemas si no se usan estándares o formatos compatibles.
