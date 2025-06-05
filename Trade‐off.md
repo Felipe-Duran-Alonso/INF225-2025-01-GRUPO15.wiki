@@ -8,20 +8,20 @@ A raíz de los concern identificados anteriormente, logramos identificar los tra
   Incorporar paralelización, scraping optimizado y uso avanzado de hardware (como GPU) aumenta la complejidad del sistema, dificultando su mantenimiento y evolución futura.
 
 - **Rendimiento (Performance) vs. Fiabilidad**  
-  Procesos altamente paralelos o veloces pueden comprometer la calidad del contenido (errores en resúmenes, pérdida de datos, etc.).
+  Procesos altamente paralelos o veloces pueden comprometer la calidad del contenido (errores en resúmenes, pérdida de datos, etc).
 
 - **Rendimiento (Performance) vs. Seguridad**  
-  Scraping masivo y rápido sin suficiente sanitización o control puede generar vulnerabilidades o provocar bloqueos por parte de sitios externos.
+  Usar scraping sin suficiente control puede generar vulnerabilidades o provocar bloqueos por parte de sitios externos.
 
 ###  Concern: **Acceso a información confiable generada a partir del sistema (Resúmenes y boletines)**
 
 ####  Trade-offs identificados:
 
-- **Fiabilidad vs. Disponibilidad** *(disponibilidad está en el top 10 como atributo de calidad)*  
-  Requiere una validación previa que retrasa la publicación, afectando el acceso inmediato al contenido.
+- **Fiabilidad vs. Disponibilidad**
+  Las validaciones previas retrasan la publicación de los boletines, afectando el acceso inmediato, su disponibilidad.
 
-- **Fiabilidad vs. Rendimiento (Performance)**  
-  Agregar revisiones humanas y lógica de control incrementa la latencia del sistema, especialmente en escenarios con mucho contenido.
+- **Fiabilidad vs. Rendimiento**  
+  Agregar revisiones humanas y lógica de control incrementa los tiempos de espera del sistema, especialmente en escenarios con mucho contenido.
 
 - **Fiabilidad vs. Deployabilidad**  
   La necesidad de versionado y control de marcas para gestionar el estado de los contenidos introduce complejidad en los ciclos de despliegue y pruebas.
@@ -34,7 +34,7 @@ A raíz de los concern identificados anteriormente, logramos identificar los tra
 ####  Trade-offs identificados:
 
 - **Usabilidad vs. Modificabilidad**  
-  Interfaces simples pueden ser difíciles de extender o mantener si están diseñadas de forma rígida o con poca modularidad.
+  Interfaces simples pueden ser difíciles de extender o mantener si están diseñadas de forma rígida.
 
 - **Usabilidad vs. Seguridad**  
   Interfaces muy accesibles, sin suficiente control de acceso o autenticación, pueden abrir puertas a fallos de seguridad o fuga de datos.
