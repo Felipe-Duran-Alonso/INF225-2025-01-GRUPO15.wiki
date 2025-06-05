@@ -94,6 +94,42 @@ De forma practica se paso a lo siguiente:
 4. Una vez realizado esto se debe acceder a la pantalla de aprobación de resúmenes (control agregado para fiabilidad). En este punto se deben agregar las etiquetas que se quieran asociar al resumen, a su vez que realizar la habilitación del mismo (Se pueden asociar etiquetas pre establecidas o crear nuevas).
 5. Ya con estas etiquetas se buscara implementar la iteración para seleccionar la fuente del boletín, así como también utilizarlas para facilitar la búsqueda en el sistema. 
 
+**Ajustes derivados de las pruebas del Hito 3**
+
+A partir de los resultados de las pruebas diseñadas e implementadas en el Hito 3, se identificaron y resolvieron los siguientes problemas:
+
+1. Campo “Objetivo” vacío al editar requerimientos
+
+    Se detectó que era posible dejar vacío el campo “Objetivo” al modificar un requerimiento. Para solucionarlo:
+
+    - Se agregó una validación en la función evaluar_modificacion (ubicada en utils.py), que impide guardar requerimientos con el campo vacío.
+
+    - Se modificó la plantilla editar_requerimientos_aux.html para mostrar un mensaje de advertencia y forzar al usuario a ingresar un texto válido.
+
+    Esta modificación se realizó con el fin de evitar inconsistencias en la base de datos y asegurar que los requerimientos mantengan una descripción clara y completa.
+
+2.  Texto demasiado extenso para la IA
+
+    Se identificó un error cuando el texto a resumir era demasiado largo y excedía el límite de tokens que la IA puede procesar. Para resolver este problema:
+
+    * Tokenización del texto:
+
+    Se integró un tokenizer compatible (modelo Llama-2-7b-chat-hf) con el fin de contar los tokens del texto ingresado. Esto permite prevenir errores del modelo cuando el texto supera el límite de procesamiento.
+
+    No fue posible utilizar el tokenizer oficial del modelo Meta-Llama-3-8B-Instruct-GGUF (modelo actualmente utilizado) debido a que requiere permisos especiales para su descarga.
+
+    Para implementar esta funcionalidad se siguió un proceso muy similar al ya realizado en hitos anteriores para configurar el modelo de IA, donde también se definieron las variables MODEL_DIR y MODEL_NAME en el archivo IA_utils.py para permitir la carga del modelo localmente.
+
+    De manera análoga, en esta oportunidad se incorporaron las variables TOKENIZER_DIR y TOKENIZER_FILES junto con los archivos necesarios para que el tokenizer funcione correctamente. Se creó además la función contar_tokens, usada por get_resumen, para verificar que el texto ingresado no supere los 2200 tokens (valor estimado en base a los 2048 tokens máximos del modelo real).
+
+    * Modificaciones adicionales:
+
+    Se adaptó la view resumir_texto para incorporar la lógica de validación de longitud del texto. Esta verificación se realiza antes de intentar generar el resumen. Si el número de tokens excede el umbral definido (2200 tokens), la función retorna un parámetro adicional al template que indica que el texto es demasiado largo.
+
+    En consecuencia, se modificó la plantilla resumir_texto.html para que, al detectar ese parámetro, despliegue un mensaje de advertencia al usuario, informando que el texto ingresado supera la capacidad del modelo y que debe ingresar un contenido más abreviado. Esto se implementó para prevenir que el usuario envíe textos que causarían errores internos por exceder la cantidad máxima de tokens soportados por la IA.
+
+    Esta decisión permite mantener la estabilidad del sistema frente a errores del modelo y entregar una experiencia de uso más robusta. Si bien podría procesarse el texto de otra forma (como dividirlo en partes), se optó por una solución simple y directa para esta etapa del proyecto, priorizando mantener un flujo claro para el usuario y prevenir fallos inesperados.
+
 
 La ejecución del programa cambio a lo siguiente: 
 
