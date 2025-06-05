@@ -28,10 +28,4 @@
 | Grupo 15 | 3/06/2025 | --- | diseño de decisiones de arquitectura | Diseño | El equipo abordó el diseño de las decisiones relacionadas con la HU trabajadas. | 2 horas |
 | Grupo 15 | 3/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos | 1 día |
 
--deteccion de conserns, 
--confeccion  de conserns
--diseño de decisiones de arquitectura
--corrección en modo operar respecto al control de versiones (2/06) 1 hora
-- analisis de implicancias en el diseño actual respecto a las decisiones de los concerns
-- redacción y solución de algunas incompatibilidades encontradas en el diseño. (3/6) (4 horas) 
-- definir pasos a seguir para la proxima entrega a partir 
+
