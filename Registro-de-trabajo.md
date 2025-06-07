@@ -26,6 +26,7 @@
 | Grupo 15 | 3/06/2025 | --- | análisis de implicancias en el diseño actual respecto a las decisiones de los concerns | Desarrollo | El equipo inició la implementación de IA generativa de resúmenes. | 4 horas |
 | Grupo 15 | 3/06/2025 | --- | redacción y solución de algunas incompatibilidades encontradas en el diseño. | Desarrollo | El equipo desarrolló un análisis de las  incompatibilidades encontradas en el diseño, documentándolo en el avance de código.  | 4 horas |
 | Grupo 15 | 3/06/2025 | --- | diseño de decisiones de arquitectura | Diseño | El equipo abordó el diseño de las decisiones relacionadas con la HU trabajadas. | 2 horas |
-| Grupo 15 | 3/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos | 1 día |
+| Grupo 15 | 3/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los conserns | 1 día |
+| Grupo 15 | 4/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) y [Editar requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los test realizados en el hito 3 | 4 horas |
 
 
