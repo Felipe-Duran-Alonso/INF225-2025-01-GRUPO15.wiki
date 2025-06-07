@@ -143,6 +143,6 @@ La ejecución del programa cambio a lo siguiente:
 
        huggingface-cli download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF
 
-> _Luego de ejecutar esta instalación se recomienda el reinicio del equipo para evitar incompatibilidades con el paquete de la IA. En el caso del [paquete de instalación](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/0daa2278c74737eeee37375739c0b3b7c8f98539/djangoproject/requirements.txt), se encuentra en la carpeta raíz del proyecto_
+> _Luego de ejecutar esta instalación se recomienda el reinicio del equipo para evitar incompatibilidades con el paquete de la IA. En el caso del [paquete de instalación](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/85707f890f6a4ca2b1194fe26b1fdf697de83994/djangoproject/requirements.txt), se encuentra en la carpeta raíz del proyecto_
 
 Como se menciono anteriormente, si bien las rutas se configuraron de forma estandarizada, en caso de no reconocerla se recomienda lo siguiente: configurar las variables _'MODEL_DIR'_ y _'MODEL_NAME'_, contenidas en el archivo _'IA_utils.py'_.
