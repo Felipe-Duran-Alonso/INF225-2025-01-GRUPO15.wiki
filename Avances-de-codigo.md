@@ -158,4 +158,4 @@ Sobre el resumen se siguió puliendo la capa de fiabilidad mencionada en los [co
 
 > _Todo el resto de sus atributos se mantienen respecto a lo mencionado en entregas anteriores._
 
-En cuanto a las dependencias, con el fin de implementar el scraper, se agrego _BeautifulSoup_ al archivo de requirements.txt, por lo mismo las instrucciones de ejecucion se mantienen respecto a la entrega anterior. 
+En cuanto a las dependencias, con el fin de implementar el scraper, se agrego _BeautifulSoup_ al archivo de requirements.txt, por lo mismo las instrucciones de ejecución se mantienen respecto a la entrega anterior. 
