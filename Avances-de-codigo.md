@@ -158,4 +158,4 @@ Sobre el resumen se siguió puliendo la capa de fiabilidad mencionada en los [co
 
 > _Todo el resto de sus atributos se mantienen respecto a lo mencionado en entregas anteriores._
 
-En cuanto a las dependencias, con el fin de implementar el scraper, se agrego _BeautifulSoup_ al archivo de [requirements.txt](djangoproject/requirements.txt), por lo mismo las instrucciones de ejecución se mantienen respecto a la entrega anterior. 
+En cuanto a las dependencias, con el fin de implementar el scraper, se agrego _BeautifulSoup_ al archivo de [requirements.txt](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/abad5d4146bf114911c9ba4a8ac96fc28fc72359/djangoproject/requirements.txt), por lo mismo las instrucciones de ejecución se mantienen respecto a la entrega anterior. 
