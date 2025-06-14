@@ -157,3 +157,5 @@ Sobre el resumen se siguió puliendo la capa de fiabilidad mencionada en los [co
    4. Estado (*Int*): Permite saber si dicho resumen se mantiene o no activo, de esta forma se pueden deshabilitar fuentes que no convenga seguir utilizando. Puede adoptar los valores de -1, 0 o 1, tendiendo los siguientes significados de forma respectiva: Se realizo recién el resumen por lo que se debe revisar el texto generado; El resumen se encuentra inhabilitado para su uso en la generación de boletines; El resumen se encuentra habilitado para su uso en la generación de boletines.
 
 > _Todo el resto de sus atributos se mantienen respecto a lo mencionado en entregas anteriores._
+
+En cuanto a las dependencias, con el fin de implementar el scraper, se agrego _BeautifulSoup_ al archivo de requirements.txt, por lo mismo las instrucciones de ejecucion se mantienen respecto a la entrega anterior. 
