@@ -41,3 +41,9 @@
 1. [Concern.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Concern)
 2. [Trade-off.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Trade%E2%80%90off)
 3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#cuarta-entrega)
+
+* ### Hito 5:
+1. [sdasda]()
+2. [sdadasdas]()
+3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#cuarta-entrega)
+
