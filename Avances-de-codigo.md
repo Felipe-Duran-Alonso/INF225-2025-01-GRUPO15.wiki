@@ -152,5 +152,8 @@ En esta entrega se continuo el trabajo de la [HU de fuentes](), para esto se fra
 
 Sobre el resumen se siguió puliendo la capa de fiabilidad mencionada en los [concerns](), terminándose de desarrollar la capa de revisión de resúmenes, al agregarle un editor del mismo y uso de etiquetas preestablecidas (en otros resúmenes) o personalizadas. Posteriormente al apruebo del resumen se agrego una capa de edición de los mismos, permitiendo habilitar o deshabilitar los mismos, modificar las etiquetas o incluso el texto per se. Para implementar todo esto a nivel grafico se tuvo que revisar la tabla de Resumenes, modificándose el siguiente cambio:
 
-[_Resumenes_](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo/_edit#tercera-entrega)
+[Resumenes:](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo/_edit#tercera-entrega)
+
    4. Estado (*Int*): Permite saber si dicho resumen se mantiene o no activo, de esta forma se pueden deshabilitar fuentes que no convenga seguir utilizando. Puede adoptar los valores de -1, 0 o 1, tendiendo los siguientes significados de forma respectiva: Se realizo recién el resumen por lo que se debe revisar el texto generado; El resumen se encuentra inhabilitado para su uso en la generación de boletines; El resumen se encuentra habilitado para su uso en la generación de boletines.
+
+> _Todo el resto de sus atributos se mantienen respecto a lo mencionado en entregas anteriores._
