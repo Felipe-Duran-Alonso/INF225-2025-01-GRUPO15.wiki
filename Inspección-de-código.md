@@ -19,3 +19,7 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 
 ## Solución de recomendaciones 
 
+**Baja modificabilidad:** _([Correxion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/templates_names.py))_
+
+
+**Manejo de excepciones omitida:** _([Correxion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/IA_utils.py))_
