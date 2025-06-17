@@ -8,14 +8,11 @@ Al momento de ejecutar la revisión de código se evidenciaron las buenas practi
 En todos esos casos se ve que fueron problemas de formato o malas practicas sintácticas. Por lo mismo decidimos dedicar el trabajo a código que pueda generar problemas reales en el funcionamiento del código. 
 
 **Baja modificabilidad:** _([WHERE](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/f0548665a931fe3b06e6268ba20896e9d1008498/inspections/HardcodeoNombres_Donde.png), [WHY](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/f0548665a931fe3b06e6268ba20896e9d1008498/inspections/HardcodeoNombres_Porque.png))_
-
-En la primera captura se puede evidenciar que ese template en particular fue escrito "a mano", para que lo renderice la vista, en tres ocasiones. Lo mencionado es altamente ineficiente ya que hace tediosa la manipulación de nombres de archivos, haciendo que tenga un grado de modificabilidad bajo, considerando que todos los render de vistas se realizaron de la misma forma. 
-
-Por lo mismo se optara por una solución generalizada que permita la variación futura de los nombres de una forma sencilla, ya que hasta el momento de realizar la prueba se volvía una tarea tediosa y poco segura, puesto que era altamente probable quedar con modificaciones pendientes.
+<br>En la primera captura se puede evidenciar que ese template en particular fue escrito "a mano", para que lo renderice la vista, en tres ocasiones. Lo mencionado es altamente ineficiente ya que hace tediosa la manipulación de nombres de archivos, haciendo que tenga un grado de modificabilidad bajo, considerando que todos los render de vistas se realizaron de la misma forma. 
+<br>Por lo mismo se optara por una solución generalizada que permita la variación futura de los nombres de una forma sencilla, ya que hasta el momento de realizar la prueba se volvía una tarea tediosa y poco segura, puesto que era altamente probable quedar con modificaciones pendientes.
 
 **Manejo de excepciones omitida:** _([WHERE](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/f0548665a931fe3b06e6268ba20896e9d1008498/inspections/ExcepcionIA_Donde.png), [WHY](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/f0548665a931fe3b06e6268ba20896e9d1008498/inspections/ExcepcionIA_Porque.png))_
-
-Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al continuarse de forma infinita hasta que se obtenga una respuesta por parte de la IA, lo hacia peligroso desde el punto de vista de consumo de componentes del equipo ya que fácilmente se podría acaparar con los recursos de forma indeterminada. El no manejar dichos errores evita la posibilidad de solución de los mismos, lo cual es complejo desde el punto de vista de escalabilidad ya que se podría estar dependiendo de la "suerte" para recibir o no respuesta. 
+<br>Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al continuarse de forma infinita hasta que se obtenga una respuesta por parte de la IA, lo hacia peligroso desde el punto de vista de consumo de componentes del equipo ya que fácilmente se podría acaparar con los recursos de forma indeterminada. El no manejar dichos errores evita la posibilidad de solución de los mismos, lo cual es complejo desde el punto de vista de escalabilidad ya que se podría estar dependiendo de la "suerte" para recibir o no respuesta. 
 
 ## Solución de recomendaciones 
 
