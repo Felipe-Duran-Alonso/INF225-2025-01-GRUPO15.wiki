@@ -18,6 +18,7 @@
 | Grupo 15 | 16/05/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Desarrollo testing endpoint 2 | Pruebas | Ejecución de tests y análisis de resultados. | 20 min |
 
 ### Cuarta entrega
+
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Grupo 15 | 31/05/2025 | --- | Detección de conserns | Análisis | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 2 horas |
@@ -29,4 +30,10 @@
 | Grupo 15 | 3/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los conserns | 1 día |
 | Grupo 15 | 6/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) y [Editar requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) | modificaciones de código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los test realizados en el hito 3 asi como agregar dependencias extras necesarias para su ejecución | 4 horas |
 
+### Cuarta entrega
+
+| Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
+| --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
+| Grupo 15 | 31/05/2025 | --- | Detección de conserns | Análisis | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 2 horas |
+| Grupo 15 | 31/05/2025 | --- | confección de conserns | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
 
