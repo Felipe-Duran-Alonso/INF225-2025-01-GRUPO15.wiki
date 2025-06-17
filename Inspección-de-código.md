@@ -1,4 +1,4 @@
-## Detección de issues afectadas
+## Detección de quality issues
 Al momento de ejecutar la revisión de código se evidenciaron las buenas practicas empleadas a lo largo del desarrollo del proyecto, principalmente ya que los principales errores capturados fueron los siguientes.
 
 ![image](https://github.com/user-attachments/assets/5a58be6a-eb59-4afd-ad0e-4d294d48fcac)
