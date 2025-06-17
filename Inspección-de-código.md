@@ -25,11 +25,14 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 
 > _Se pueden ver las modificaciones al detalle en los commit "[corrección nombres](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/8abbd52b6bab882224b48a2e8637cd9284d764a9)" y "[corrección nombres 2](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/ca8e1fbeaacab6329b23123a82529bce198281b9)"_
 
+
 **Manejo de excepciones omitida:** 
 
 > _Se pueden ver las modificaciones al detalle en el commit "[Manejo de excepción IA](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf)"_
 
+
 **Resultados** 
+
 En lo que respecta al resultado de dichas modificaciones, se filtro mediante fecha para revisar así únicamente el código de los commit mencionado (quality issues), evidenciándose en la [captura correspondiente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccion.png). 
 En dicha inspección se pudo ver que las modificaciones empleadas fueron bastante asertivas (funcionalmente hablando), puesto que se vieron únicamente errores relacionados a la semántica. 
 
