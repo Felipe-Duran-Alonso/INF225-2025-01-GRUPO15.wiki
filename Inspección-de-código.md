@@ -29,5 +29,5 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 
 > _Se pueden ver las modificaciones al detalle en el commit "[Manejo de excepción IA](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf)"_
 
-En lo que respecta al resultado de dichas modificaciones, se filtro mediante fecha para revisar así únicamente el código de los commit mencionado, evidenciándose en la [captura correspondiente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/28325430e3d2c39b15dc4820bac0332f3510d165/inspections/re-inspeccion.png). 
+En lo que respecta al resultado de dichas modificaciones, se filtro mediante fecha para revisar así únicamente el código de los commit mencionado, evidenciándose en la [captura correspondiente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccion.png). 
 En dicha inspección se pudo ver que las modificaciones empleadas fueron bastante asertivas, puesto que se vieron únicamente errores relacionado a la semántica. Los primeros dos haciendo referencia a que se deberían importar únicamente las constantes a usar en el archivo 
