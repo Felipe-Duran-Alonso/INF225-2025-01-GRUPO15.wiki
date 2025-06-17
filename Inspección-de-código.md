@@ -20,8 +20,7 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 ## Solución de recomendaciones 
 
 **Baja modificabilidad:** 
-
-
+<br>Para solventar esta carencia se opto por generar un [nuevo archivo](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/1d2035c2ec16793e2421e6321ab6fe8ec4ec7dac/djangoproject/myapp/templates_names.py), el cual contenga todos los nombres de los archivos, almacenándolos como constante. De esta forma se puede importar dicha "lista" de nombres en cada archivo que se requiera usar algún template. Esto hace que a futuro sea mucho mas fácil la modificabilidad de los archivos, propagando dicho cambios en cascada. Siguiendo en la misma linea, con el fin de optimizar el orden se separaron los templates por temáticas en distintos directorios, siendo estos concatenados con los templates según corresponda. Ambas inclusiones se complementaron para lograr un acceso intuitivo a las pantallas, así como también se favorece la escalabilidad del proyecto.
 
 > _Se pueden ver las modificaciones al detalle en los commit "[corrección nombres](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/8abbd52b6bab882224b48a2e8637cd9284d764a9)" y "[corrección nombres 2](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/ca8e1fbeaacab6329b23123a82529bce198281b9)"_
 
@@ -32,8 +31,7 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 
 
 **Resultados** 
-
-En lo que respecta al resultado de dichas modificaciones, se filtro mediante fecha para revisar así únicamente el código de los commit mencionado (quality issues), evidenciándose en la [captura correspondiente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccion.png). 
+<br>En lo que respecta al resultado de dichas modificaciones, se filtro mediante fecha para revisar así únicamente el código de los commit mencionado (quality issues), evidenciándose en la [captura correspondiente](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccion.png). 
 En dicha inspección se pudo ver que las modificaciones empleadas fueron bastante asertivas (funcionalmente hablando), puesto que se vieron únicamente errores relacionados a la semántica. 
 
 Los primeros dos haciendo referencia a que se deberían importar únicamente las constantes a usar en el archivo ".py" asociado _([WHERE](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccionImport_Donde.png), [WHY](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/22dab23c84ed366f7a273f7ba970111b3af5c641/inspections/Re-inspeccionImport_Porque.png))_, decidimos no implementar dicha sugerencia principalmente para que no sea tediosa la inclusión de los archivos ".html" a cada una de componentes, siguiendo así una lógica de llegar y usar. Desde el punto de vista del uso de las constantes definidas, se tenderán a usar todas las generadas, por lo que sirve incluir todos los valores.
