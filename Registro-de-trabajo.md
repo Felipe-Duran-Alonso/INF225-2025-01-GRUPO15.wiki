@@ -34,6 +34,8 @@
 
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
-| Grupo 15 | 31/05/2025 | --- | Detección de conserns | Análisis | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 2 horas |
-| Grupo 15 | 31/05/2025 | --- | confección de conserns | Desarrollo | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-
+| Grupo 15 | 15/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Mejoramiento de obtención de resúmenes | Desarrollo | El equipo se reunió para identificar conserns  que impacten atributos de calidad y decisiones de arquitectura. | 2 horas |
+| Grupo 15 | 16/05/2025 | --- | Inspección de Código con Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
+| Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
+| Grupo 15 | 16/05/2025 | --- | Realización de cambios tras pruebas de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
+| Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
