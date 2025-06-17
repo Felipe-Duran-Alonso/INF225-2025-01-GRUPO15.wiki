@@ -45,5 +45,5 @@
 * ### Hito 5:
 1. [Inspección de codigo.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Inspecci%C3%B3n-de-c%C3%B3digo)
 2. [sdadasdas.]()
-3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#cuarta-entrega)
+3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#quinta-entrega)
 
