@@ -19,7 +19,11 @@ Este punto estaba manejado de forma funcional, pero sumamente ineficiente. Al co
 
 ## Solución de recomendaciones 
 
-**Baja modificabilidad:** _([Correxion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/templates_names.py))_
+**Baja modificabilidad:** _([Correccion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/templates_names.py))_
 
 
-**Manejo de excepciones omitida:** _([Correxion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/IA_utils.py))_
+> _Se pueden ver las modificaciones al detalle en los commit "[corrección nombres](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/8abbd52b6bab882224b48a2e8637cd9284d764a9)" y "[corrección nombres 2](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/ca8e1fbeaacab6329b23123a82529bce198281b9)"_
+
+**Manejo de excepciones omitida:** _([Correccion](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf/djangoproject/myapp/IA_utils.py))_
+
+> _Se pueden ver las modificaciones al detalle en el commit "[Manejo de excepción IA](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/commit/48b88e2701bc0cab1afe2ec36c4d53847be6dcaf)"_
