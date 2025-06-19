@@ -45,6 +45,6 @@
 * ### Hito 5:
    > _Por simplicidad las modificaciones de código detalladas en la inspección, no fueron mencionas en los avances de código._
 1. [Inspección de codigo.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Inspecci%C3%B3n-de-c%C3%B3digo)
-2. [sdadasdas.]()
+2. [Pruebas de carga.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Pruebas-de-carga)
 3. [Avances de código.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/wiki/Avances-de-codigo#quinta-entrega)
 
