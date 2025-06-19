@@ -36,3 +36,9 @@ Se siguió la misma escala mencionada en la estimación realizada anteriormente.
 | [Análisis de datos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/3) |  _s_  |
 | [Modificar boletín con WYSIWYG.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/5) |  _xl_  |
 | [Exportar boletines en diferentes formatos de archivos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4) |  _xs_  |
+
+En cuanto a la escala, se pudieron ver cambios drásticos respecto a lo estimado inicialmente. Esto se debe principalmente a la subestimación de ciertas funciones y sobre estimación de otras. Específicamente esto se refleja en el caso de Integrar nuevas fuentes y exportar boletines respectivamente.
+
+En el caso de la primera, esta esta relacionada directamente con el principal requisito funcional del sistema, el cual seria la generación de boletines y resúmenes de fuentes a partir de modelos de IA. En cuanto a su implementación, esto se dejo muy encaminado para lo que pasaría a ser una implementación final, faltando únicamente el desarrollo de un algoritmo de iteración sobre los resúmenes para generar el resumen. Se paso esto a la principal prioridad ya que al terminarse esto el proyecto llegaría a un estado de avance considerable funcionalmente hablando. 
+
+En cambio, exportar en diferentes formatos es una funcionalidad que ya se encuentra
