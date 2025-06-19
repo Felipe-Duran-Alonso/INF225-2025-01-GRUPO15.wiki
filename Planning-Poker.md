@@ -28,3 +28,11 @@ La posibilidad de exportar los boletines en distintos formatos (PDF, Word, HTML)
 ## Re-estimación de historias de usuario
 
 Se siguió la misma escala mencionada en la estimación realizada anteriormente. En base a esto, se llego a los siguientes puntajes:
+
+|    Historia de usuario   |    Puntaje     |
+| ------------- | ------------- |
+| [Integrar nuevas fuentes confiables.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) |  _xl_ |
+| [Notificaciones de nueva información.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/2) |  _m_  |
+| [Análisis de datos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/3) |  _m_  |
+| [Modificar boletín con WYSIWYG.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/5) |  _l_  |
+| [Exportar boletines en diferentes formatos de archivos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4) |  _xxl_  |
