@@ -41,3 +41,6 @@ A continuación, se presenta el gráfico de tiempo de respuesta correspondiente 
 
 En esta prueba se simularon 90 usuarios concurrentes durante un periodo de 30 segundos.
 
+![Gráfico de response time](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/blob/master/loadtests/Response%20Time%20Graph.png)
+
+
