@@ -41,4 +41,6 @@ En cuanto a la escala, se pudieron ver cambios drásticos respecto a lo estimado
 
 En el caso de la primera, esta esta relacionada directamente con el principal requisito funcional del sistema, el cual seria la generación de boletines y resúmenes de fuentes a partir de modelos de IA. En cuanto a su implementación, esto se dejo muy encaminado para lo que pasaría a ser una implementación final, faltando únicamente el desarrollo de un algoritmo de iteración sobre los resúmenes para generar el resumen. Se paso esto a la principal prioridad ya que al terminarse esto el proyecto llegaría a un estado de avance considerable funcionalmente hablando. 
 
-En cambio, exportar en diferentes formatos es una funcionalidad que ya se encuentra
+En cambio, exportar en diferentes formatos es una funcionalidad que ya se encuentra en un nivel de avance prácticamente pleno. Creemos que este requisito se sobre estimo, ya que no va relacionado directamente con el core de las funcionalidades requeridas por el cliente. En este caso se puede ver que pasa mas a un segundo plano respecto a la HU mencionado anteriormente, especialmente en el nivel actual de desarrollo, puesto que el manejo de distintos formatos ya se encuentra en un nivel funcionalmente aceptable. 
+
+En cuanto a las otras historias de usuario, detectadas en los requerimientos del sistema, 
