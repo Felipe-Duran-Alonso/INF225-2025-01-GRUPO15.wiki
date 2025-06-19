@@ -31,8 +31,8 @@ Se siguió la misma escala mencionada en la estimación realizada anteriormente.
 
 |    Historia de usuario   |    Puntaje     |
 | ------------- | ------------- |
-| [Integrar nuevas fuentes confiables.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) |  __ |
-| [Notificaciones de nueva información.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/2) |  __  |
-| [Análisis de datos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/3) |  __  |
-| [Modificar boletín con WYSIWYG.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/5) |  __  |
-| [Exportar boletines en diferentes formatos de archivos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4) |  __  |
+| [Integrar nuevas fuentes confiables.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) |  _xxl_ |
+| [Notificaciones de nueva información.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/2) |  _m_  |
+| [Análisis de datos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/3) |  _s_  |
+| [Modificar boletín con WYSIWYG.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/5) |  _xl_  |
+| [Exportar boletines en diferentes formatos de archivos.](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/4) |  _xs_  |
