@@ -26,3 +26,5 @@ Se puede ver debido a los puntajes obtenidos que la HU mas prioritaria es _'Expo
 La posibilidad de exportar los boletines en distintos formatos (PDF, Word, HTML) permite adaptarse a las necesidades de distintos públicos objetivo, facilitando su acceso, distribución y reutilización en diversos contextos profesionales. Esta funcionalidad aporta un valor inmediato y tangible, mejorando la experiencia del usuario y ampliando el impacto del boletín.
 
 ## Re-estimación de historias de usuario
+
+Se siguió la misma escala mencionada en la estimación realizada anteriormente. En base a esto, se llego a los siguientes puntajes:
