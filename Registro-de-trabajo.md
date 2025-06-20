@@ -39,3 +39,4 @@
 | Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
 | Grupo 15 | 16/05/2025 | --- | Realización de cambios tras pruebas de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
 | Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
+| Grupo 15 | 17/05/2025 | --- | Pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
