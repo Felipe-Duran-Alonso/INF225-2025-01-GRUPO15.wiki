@@ -35,8 +35,10 @@
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
 | Grupo 15 | 15/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | Mejoramiento de obtención de resúmenes | Desarrollo | Se implementaron mejoras en la interfaz y herramientas al momento de realizar resumenes, incluido scraper, aumento de capacidad para resumir de la IA, resumir texto scrapeado y poder editar durante todo el desarrollo del resumen. | 7 horas |
-| Grupo 15 | 16/05/2025 | --- | Inspección de Código con Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-| Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-| Grupo 15 | 16/05/2025 | --- | Realización de cambios tras pruebas de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-| Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 1 hora |
-| Grupo 15 | 17/05/2025 | --- | Pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
+| Grupo 15 | 16/05/2025 | --- | Inspección de Código con Sonarqube  | Análisis | Se paso el código correspondiente a analizar. | 1 hora |
+| Grupo 15 | 16/05/2025 | --- | Toma de evidencias de los resultados de Sonarqube  | Análisis | Se tomaron evidencias del uso de Sonarqube y sus resultados. | 1 hora |
+| Grupo 15 | 16/05/2025 | --- | Realización de cambios tras pruebas de Sonarqube  | Desarrollo | El equipo implementó los cambios pertinentes según el análisis y recomendación de Sonarqube. | 1 hora |
+| Grupo 15 | 17/05/2025 | --- | Diseño de pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
+| Grupo 15 | 17/05/2025 | --- | Ejecución de pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
+| Grupo 15 | 18/05/2025 | --- | Inspección de código  | Análisis | Se registraron las quality issues detectadas de la pruebas de Sonarqube y se clasificaron según su tipo. Se anotó su solución y los cambios hechos tras la retroalimentación de Sonarqube. | 3 hora |
+| Grupo 15 | 20/05/2025 | --- | Re-estimación de HUs  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 4 hora |
