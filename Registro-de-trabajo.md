@@ -40,5 +40,6 @@
 | Grupo 15 | 16/05/2025 | --- | Realización de cambios tras pruebas de Sonarqube  | Desarrollo | El equipo implementó los cambios pertinentes según el análisis y recomendación de Sonarqube. | 1 hora |
 | Grupo 15 | 17/05/2025 | --- | Diseño de pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
 | Grupo 15 | 17/05/2025 | --- | Ejecución de pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
+| Grupo 15 | 17/05/2025 | --- | Resultados de pruebas de carga  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 6 hora |
 | Grupo 15 | 18/05/2025 | --- | Inspección de código  | Análisis | Se registraron las quality issues detectadas de la pruebas de Sonarqube y se clasificaron según su tipo. Se anotó su solución y los cambios hechos tras la retroalimentación de Sonarqube. | 3 hora |
 | Grupo 15 | 20/05/2025 | --- | Re-estimación de HUs  | Análisis | El equipo determino y selecciono 3 concerns de mayor redundancia de acuerdo con las identificaciones del cliente. | 4 hora |
