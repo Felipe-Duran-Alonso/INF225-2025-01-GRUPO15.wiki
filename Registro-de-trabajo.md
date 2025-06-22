@@ -41,5 +41,5 @@
 | Grupo 15 | 17/05/2025 | --- | Diseño de pruebas de carga  | Diseño | Se diseñaron las 3 pruebas de carga a realizar (con Apache JMeter) en base a 3 ámbitos seleccionados del proyecto. | 4 horas |
 | Grupo 15 | 17/05/2025 | --- | Ejecución de pruebas de carga  | Desarrollo | Se ejecutaron las pruebas de carga. | 1 hora |
 | Grupo 15 | 17/05/2025 | --- | Resultados de pruebas de carga  | Análisis | Se analizaron y registraron los resultados de las pruebas de carga realizadas. | 1 hora |
-| Grupo 15 | 18/05/2025 | --- | Inspección de código  | Análisis | Se registraron las quality issues detectadas de la pruebas de Sonarqube y se clasificaron según su tipo. Se anotó su solución y los cambios hechos tras la retroalimentación de Sonarqube. | 3 hora |
-| Grupo 15 | 20/05/2025 | --- | Re-estimación de HUs  | Análisis | El equipo se junto para realizar un nuevo planin Poker y re-evaluar las HU en base a la experiencia acumulada.  | 4 hora |
+| Grupo 15 | 18/05/2025 | --- | Inspección de código  | Análisis | Se registraron las quality issues detectadas de la pruebas de Sonarqube y se clasificaron según su tipo. Se anotó su solución y los cambios hechos tras la retroalimentación de Sonarqube. | 3 horas |
+| Grupo 15 | 20/05/2025 | --- | Re-estimación de HUs  | Análisis | El equipo se junto para realizar un nuevo planin Poker y re-evaluar las HU en base a la experiencia acumulada.  | 4 horas |
