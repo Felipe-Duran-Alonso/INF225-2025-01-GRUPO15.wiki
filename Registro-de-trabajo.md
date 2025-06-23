@@ -30,7 +30,7 @@
 | Grupo 15 | 3/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) | modificaciones de artefactos y código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los conserns | 1 día |
 | Grupo 15 | 6/06/2025 | [Integrar nuevas fuentes confiables](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/1) y [Editar requerimientos](https://github.com/Felipe-Duran-Alonso/INF225-2025-01-GRUPO15/issues/8) | modificaciones de código correspondiente | Desarrollo | Se desarrollaron los cambios pertinentes de código en base a los resultados obtenidos de los test realizados en el hito 3 asi como agregar dependencias extras necesarias para su ejecución | 4 horas |
 
-### Cuarta entrega
+### Quinta entrega
 
 | Nombre grupo | Fecha de registro | HU | Nombre tarea | Ámbito tarea | Descripción de trabajo realizado | Tiempo |
 | --------------|-------------------|----|--------------|---------------|----------------------------------|----------------|
